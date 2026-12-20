@@ -1,0 +1,4987 @@
+{
+  "site": {
+    "name": "知库导航 KnowLib",
+    "description": "KnowLib知库导航聚合5000+自学资源，公考、教资、职业考证、编程、设计、跨境电商、AI教程、副业创业、中小学、考研、外语考试资料一键检索，海量自学资源免费自取。",
+    "heroTitle": "资源共享，自学自强",
+    "heroSubtitle": "聚合各类技能、职场、考证与兴趣资源，支持检索和一键直达，随取随学",
+    "logo": "NAV",
+    "footer": "本站资源均源于网络公开分享 · 若涉及版权敬请联系下架"
+  },
+  "stats": {
+    "categories": 49,
+    "resources": 506
+  },
+  "tree": [
+    {
+      "name": "职业证考",
+      "slug": "certifications",
+      "accent": {
+        "bar": "from-amber-400 to-purple-500",
+        "dot": "from-amber-400 to-purple-500",
+        "glow": "text-amber-400"
+      },
+      "resources": [
+        {
+          "id": 1,
+          "title": "公务员考试",
+          "url": "https://pan.quark.cn/s/26109b53e5bf",
+          "description": "超全公考资源包",
+          "icon": "palace",
+          "resourceName": "公务员考试",
+          "resourceCategory": "certifications"
+        },
+        {
+          "id": 2,
+          "title": "银行从业资格",
+          "url": "https://pan.quark.cn/s/740caeea0e14",
+          "description": "银行从业资格考试资料合集",
+          "icon": "bank",
+          "resourceName": "银行从业资格",
+          "resourceCategory": "certifications"
+        },
+        {
+          "id": 3,
+          "title": "初级会计师",
+          "url": "https://pan.quark.cn/s/020ecf46e27e",
+          "description": "初级会计基础押题资料",
+          "icon": "expenses-one",
+          "resourceName": "初级会计师",
+          "resourceCategory": "certifications"
+        },
+        {
+          "id": 4,
+          "title": "中级经济师",
+          "url": "https://pan.quark.cn/s/a6c3d0e202fd",
+          "description": "中级经济师考试课程",
+          "icon": "finance",
+          "resourceName": "中级经济师",
+          "resourceCategory": "certifications"
+        },
+        {
+          "id": 5,
+          "title": "法律职业资格",
+          "url": "https://pan.quark.cn/s/e6772ba74710",
+          "description": "法考备考资料大全",
+          "icon": "balance-two",
+          "resourceName": "法律职业资格",
+          "resourceCategory": "certifications"
+        },
+        {
+          "id": 6,
+          "title": "税务师考试",
+          "url": "https://pan.quark.cn/s/32def2de69fc",
+          "description": "税务师考试资料合集",
+          "icon": "bill",
+          "resourceName": "税务师考试",
+          "resourceCategory": "certifications"
+        },
+        {
+          "id": 7,
+          "title": "一级建造师",
+          "url": "https://pan.quark.cn/s/51fe9b93e217",
+          "description": "一建考试真题网课大全",
+          "icon": "dubai",
+          "resourceName": "一级建造师",
+          "resourceCategory": "certifications"
+        },
+        {
+          "id": 8,
+          "title": "二级建造师",
+          "url": "https://pan.quark.cn/s/1cdf1ec51497",
+          "description": "二建考试资料合集",
+          "icon": "city-one",
+          "resourceName": "二级建造师",
+          "resourceCategory": "certifications"
+        },
+        {
+          "id": 9,
+          "title": "工程造价师",
+          "url": "https://pan.quark.cn/s/b6b8076e9b4b",
+          "description": "工程造价师证备考材料",
+          "icon": "hammer-and-anvil",
+          "resourceName": "工程造价师",
+          "resourceCategory": "certifications"
+        },
+        {
+          "id": 10,
+          "title": "监理工程师",
+          "url": "https://pan.quark.cn/s/85a3ec7df2fa",
+          "description": "监理工程师考试课程",
+          "icon": "worker",
+          "resourceName": "监理工程师",
+          "resourceCategory": "certifications"
+        },
+        {
+          "id": 11,
+          "title": "教师资格证",
+          "url": "https://pan.quark.cn/s/7a04ab7c9db9",
+          "description": "教师资格证考试资料大全",
+          "icon": "degree-hat",
+          "resourceName": "教师资格证",
+          "resourceCategory": "certifications"
+        },
+        {
+          "id": 12,
+          "title": "教资面试",
+          "url": "https://pan.quark.cn/s/55adf1b3197d",
+          "description": "教资面试全过程攻略",
+          "icon": "hands",
+          "resourceName": "教资面试",
+          "resourceCategory": "certifications"
+        },
+        {
+          "id": 13,
+          "title": "普通话考试",
+          "url": "https://pan.quark.cn/s/9d6f00188f98",
+          "description": "普通话等级考试资料合集",
+          "icon": "people-speak",
+          "resourceName": "普通话考试",
+          "resourceCategory": "certifications"
+        },
+        {
+          "id": 14,
+          "title": "初中级社工",
+          "url": "https://pan.quark.cn/s/4a66885e4228",
+          "description": "中级+初级社工备考资料",
+          "icon": "vest",
+          "resourceName": "初中级社工",
+          "resourceCategory": "certifications"
+        },
+        {
+          "id": 15,
+          "title": "军队文职",
+          "url": "https://pan.quark.cn/s/5dd0a616cd56",
+          "description": "军队文职考试笔记+真题",
+          "icon": "shield",
+          "resourceName": "军队文职",
+          "resourceCategory": "certifications"
+        },
+        {
+          "id": 16,
+          "title": "招警辅警考试",
+          "url": "https://pan.quark.cn/s/03afe965a42c",
+          "description": "招警辅警考试资料",
+          "icon": "report",
+          "resourceName": "招警辅警考试",
+          "resourceCategory": "certifications"
+        },
+        {
+          "id": 17,
+          "title": "导游资格证",
+          "url": "https://pan.quark.cn/s/ba2c48f670f9",
+          "description": "全国导游证考试课程资料",
+          "icon": "journey",
+          "resourceName": "导游资格证",
+          "resourceCategory": "certifications"
+        },
+        {
+          "id": 18,
+          "title": "执业药师证",
+          "url": "https://pan.quark.cn/s/c03d23eb4311",
+          "description": "执业药师考试课程",
+          "icon": "pills",
+          "resourceName": "执业药师证",
+          "resourceCategory": "certifications"
+        },
+        {
+          "id": 19,
+          "title": "计算机等级",
+          "url": "https://pan.quark.cn/s/081fe7893484",
+          "description": "计算机等级考试资料",
+          "icon": "workbench",
+          "resourceName": "计算机等级",
+          "resourceCategory": "certifications"
+        },
+        {
+          "id": 20,
+          "title": "中级软考",
+          "url": "https://pan.quark.cn/s/cd12e01b344f",
+          "description": "中级软考网络工程师课程",
+          "icon": "file-code",
+          "resourceName": "中级软考",
+          "resourceCategory": "certifications"
+        },
+        {
+          "id": 21,
+          "title": "无人机执照",
+          "url": "https://pan.quark.cn/s/03afe965a42c",
+          "description": "CAAC无人机执照考试题库",
+          "icon": "drone",
+          "resourceName": "无人机执照",
+          "resourceCategory": "certifications"
+        }
+      ],
+      "id": 1,
+      "children": []
+    },
+    {
+      "name": "职业培训",
+      "slug": "skills-training",
+      "children": [
+        {
+          "name": "职场情商",
+          "slug": "communication-skills",
+          "resources": [
+            {
+              "id": 22,
+              "title": "小白职场沟通训练课",
+              "url": "https://pan.quark.cn/s/e3d0aa24fa2a",
+              "description": "基础职场沟通技巧入门",
+              "icon": "communication",
+              "resourceName": "小白职场沟通训练课",
+              "resourceCategory": "communication-skills"
+            },
+            {
+              "id": 23,
+              "title": "互联网大厂工作法",
+              "url": "https://pan.quark.cn/s/66ae2724a1ee",
+              "description": "职场新人必学职业技能",
+              "icon": "communication",
+              "resourceName": "互联网大厂工作法",
+              "resourceCategory": "communication-skills"
+            },
+            {
+              "id": 24,
+              "title": "程序员职场情商课",
+              "url": "https://pan.quark.cn/s/45b1696fbfd4",
+              "description": "专为程序员打造的职场沟通课",
+              "icon": "programmer",
+              "resourceName": "程序员职场情商课",
+              "resourceCategory": "communication-skills"
+            },
+            {
+              "id": 25,
+              "title": "职场人性沟通术",
+              "url": "https://pan.quark.cn/s/600b1dc12f55",
+              "description": "让你不怕在职场说错话",
+              "icon": "communication",
+              "resourceName": "职场人性沟通术",
+              "resourceCategory": "communication-skills"
+            },
+            {
+              "id": 26,
+              "title": "高情商沟通技巧课",
+              "url": "https://pan.quark.cn/s/65a59b0a7e02",
+              "description": "360度高情商沟通技巧视频",
+              "icon": "communication",
+              "resourceName": "高情商沟通技巧课",
+              "resourceCategory": "communication-skills"
+            },
+            {
+              "id": 27,
+              "title": "中国职场潜规则36讲",
+              "url": "https://pan.quark.cn/s/bd2a4f8321bc",
+              "description": "36个职场处世法则",
+              "icon": "communication",
+              "resourceName": "中国职场潜规则36讲",
+              "resourceCategory": "communication-skills"
+            },
+            {
+              "id": 28,
+              "title": "职场极简管理课",
+              "url": "https://pan.quark.cn/s/524bb74cfea8",
+              "description": "教你带好团队当好领导",
+              "icon": "communication",
+              "resourceName": "职场极简管理课",
+              "resourceCategory": "communication-skills"
+            },
+            {
+              "id": 29,
+              "title": "精准表达30讲",
+              "url": "https://pan.quark.cn/s/ccd6953c573e",
+              "description": "能成事儿的表达课程",
+              "icon": "people-speak2",
+              "resourceName": "精准表达30讲",
+              "resourceCategory": "communication-skills"
+            },
+            {
+              "id": 30,
+              "title": "29堂即兴表达课",
+              "url": "https://pan.quark.cn/s/983850f57f0e",
+              "description": "让你敢说能说会说搞定人际",
+              "icon": "people-speak2",
+              "resourceName": "29堂即兴表达课",
+              "resourceCategory": "communication-skills"
+            },
+            {
+              "id": 31,
+              "title": "个人情商提升课",
+              "url": "https://pan.quark.cn/s/b360796f804a",
+              "description": "32个高情商公式建立个人优势",
+              "icon": "people-speak2",
+              "resourceName": "个人情商提升课",
+              "resourceCategory": "communication-skills"
+            },
+            {
+              "id": 32,
+              "title": "公众表达课",
+              "url": "https://pan.quark.cn/s/78e037337ab9",
+              "description": "不敢当众说话看看这个",
+              "icon": "people-speak2",
+              "resourceName": "公众表达课",
+              "resourceCategory": "communication-skills"
+            },
+            {
+              "id": 33,
+              "title": "35天超级说服力",
+              "url": "https://pan.quark.cn/s/20319f985b26",
+              "description": "黄执中教你如何培养说服力",
+              "icon": "people-speak2",
+              "resourceName": "35天超级说服力",
+              "resourceCategory": "communication-skills"
+            },
+            {
+              "id": 34,
+              "title": "职场酒局饭桌技巧",
+              "url": "https://pan.quark.cn/s/b5cc8e75ec8b",
+              "description": "带你搞懂职场酒局人情世故",
+              "icon": "liqueur",
+              "resourceName": "职场酒局饭桌技巧",
+              "resourceCategory": "communication-skills"
+            },
+            {
+              "id": 35,
+              "title": "餐桌社交全攻略",
+              "url": "https://pan.quark.cn/s/834c3a8e0ebb",
+              "description": "教你会说话会办事办成事",
+              "icon": "liqueur",
+              "resourceName": "餐桌社交全攻略",
+              "resourceCategory": "communication-skills"
+            },
+            {
+              "id": 36,
+              "title": "酒桌交际秘籍",
+              "url": "https://pan.quark.cn/s/f6ffc8fee51c",
+              "description": "营销人酒桌交际宝典",
+              "icon": "liqueur",
+              "resourceName": "酒桌交际秘籍",
+              "resourceCategory": "communication-skills"
+            },
+            {
+              "id": 37,
+              "title": "体制单位阳谋",
+              "url": "https://pan.quark.cn/s/406e38d2140c",
+              "description": "讲透体制内单位门道251节",
+              "icon": "palace2",
+              "resourceName": "体制单位阳谋",
+              "resourceCategory": "communication-skills"
+            },
+            {
+              "id": 38,
+              "title": "体制内生存教科书",
+              "url": "https://pan.quark.cn/s/39ad7bfbd4c4",
+              "description": "破解单位潜规则实战指南集",
+              "icon": "palace2",
+              "resourceName": "体制内生存教科书",
+              "resourceCategory": "communication-skills"
+            },
+            {
+              "id": 39,
+              "title": "体制内生存与晋升之道",
+              "url": "https://pan.quark.cn/s/a02705558a5b",
+              "description": "从零教你混好体制职场",
+              "icon": "palace2",
+              "resourceName": "体制内生存与晋升之道",
+              "resourceCategory": "communication-skills"
+            },
+            {
+              "id": 40,
+              "title": "怎样对付难相处的人",
+              "url": "https://pan.quark.cn/s/7e94d4149fde",
+              "description": "教你拿捏难相处的职场同事",
+              "icon": "palace2",
+              "resourceName": "怎样对付难相处的人",
+              "resourceCategory": "communication-skills"
+            }
+          ],
+          "id": 3,
+          "children": []
+        },
+        {
+          "name": "设计技能",
+          "slug": "design-skills",
+          "resources": [
+            {
+              "id": 41,
+              "title": "Photoshop教程",
+              "url": "https://pan.quark.cn/s/d0e73131340d",
+              "description": "PS教程萌新系统入门课",
+              "icon": "adobe-photoshop",
+              "resourceName": "Photoshop教程",
+              "resourceCategory": "design-skills"
+            },
+            {
+              "id": 42,
+              "title": "剪映高级课程",
+              "url": "https://pan.quark.cn/s/f4639ba87c57",
+              "description": "剪映从入门到精通",
+              "icon": "mediaeditor",
+              "resourceName": "剪映高级课程",
+              "resourceCategory": "design-skills"
+            },
+            {
+              "id": 43,
+              "title": "AI+短视频剪辑教程",
+              "url": "https://pan.quark.cn/s/6730641aad14",
+              "description": "AI视频剪辑实操课0基础到精通",
+              "icon": "playback-progress",
+              "resourceName": "AI+短视频剪辑教程",
+              "resourceCategory": "design-skills"
+            },
+            {
+              "id": 44,
+              "title": "剪辑特效就业实操",
+              "url": "https://pan.quark.cn/s/ff8aa7f2e681",
+              "description": "剪辑特效1对1就业营实操",
+              "icon": "playback-progress",
+              "resourceName": "剪辑特效就业实操",
+              "resourceCategory": "design-skills"
+            },
+            {
+              "id": 45,
+              "title": "短视频切片剪辑",
+              "url": "https://pan.quark.cn/s/4df38de002ee",
+              "description": "短视频切片剪辑实战指南",
+              "icon": "playback-progress",
+              "resourceName": "短视频切片剪辑",
+              "resourceCategory": "design-skills"
+            },
+            {
+              "id": 46,
+              "title": "企业宣传片拍摄课程",
+              "url": "https://pan.quark.cn/s/9d771525ad54",
+              "description": "教你拍出高质量企业宣传片",
+              "icon": "playback-progress",
+              "resourceName": "企业宣传片拍摄课程",
+              "resourceCategory": "design-skills"
+            },
+            {
+              "id": 47,
+              "title": "音效剪辑思维课",
+              "url": "https://pan.quark.cn/s/cfed442de211",
+              "description": "音效剪辑后期剪辑师必备",
+              "icon": "sound-wave",
+              "resourceName": "音效剪辑思维课",
+              "resourceCategory": "design-skills"
+            },
+            {
+              "id": 48,
+              "title": "UI设计师入门指南",
+              "url": "https://pan.quark.cn/s/8bf019a6343a",
+              "description": "UI设计师入门指南全套课程",
+              "icon": "graphic-design",
+              "resourceName": "UI设计师入门指南",
+              "resourceCategory": "design-skills"
+            },
+            {
+              "id": 49,
+              "title": "UI设计入门到进阶",
+              "url": "https://pan.quark.cn/s/05027fe874fa",
+              "description": "从入门到进阶UI设计全能实战",
+              "icon": "graphic-design",
+              "resourceName": "UI设计入门到进阶",
+              "resourceCategory": "design-skills"
+            },
+            {
+              "id": 50,
+              "title": "3DMAX室内设计教学",
+              "url": "https://pan.quark.cn/s/d700ac75f91b",
+              "description": "3DMAX室内设计行业实战课",
+              "icon": "format-brush",
+              "resourceName": "3DMAX室内设计教学",
+              "resourceCategory": "design-skills"
+            },
+            {
+              "id": 51,
+              "title": "室内空间设计实战",
+              "url": "https://pan.quark.cn/s/f7bd7cbc9468",
+              "description": "室内空间设计手法运用底层逻辑",
+              "icon": "format-brush",
+              "resourceName": "室内空间设计实战",
+              "resourceCategory": "design-skills"
+            },
+            {
+              "id": 52,
+              "title": "​电商视觉营销策划",
+              "url": "https://pan.quark.cn/s/901f1368b8c4",
+              "description": "电商视觉营销策划系统课",
+              "icon": "shopping-bag",
+              "resourceName": "​电商视觉营销策划",
+              "resourceCategory": "design-skills"
+            },
+            {
+              "id": 53,
+              "title": "CAD入门到精通",
+              "url": "https://pan.quark.cn/s/91fbeed29b33",
+              "description": "15天进阶CAD高手126节课",
+              "icon": "graphic-design",
+              "resourceName": "CAD入门到精通",
+              "resourceCategory": "design-skills"
+            },
+            {
+              "id": 54,
+              "title": "Blender快速入门",
+              "url": "https://pan.quark.cn/s/fc0fd113705b",
+              "description": "Blender快速入门全套视频",
+              "icon": "blender",
+              "resourceName": "Blender快速入门",
+              "resourceCategory": "design-skills"
+            },
+            {
+              "id": 55,
+              "title": "Zbrush造型教程",
+              "url": "https://pan.quark.cn/s/b24a22811ea5",
+              "description": "Zbrush造型入门到精通系列",
+              "icon": "graphic-design",
+              "resourceName": "Zbrush造型教程",
+              "resourceCategory": "design-skills"
+            }
+          ],
+          "id": 4,
+          "children": []
+        },
+        {
+          "name": "跨境贸易",
+          "slug": "global-trading-skills",
+          "resources": [
+            {
+              "id": 56,
+              "title": "外贸课程大合集",
+              "url": "https://pan.quark.cn/s/03bc563075d9",
+              "description": "新手到外贸精英全流程",
+              "icon": "earth",
+              "resourceName": "外贸课程大合集",
+              "resourceCategory": "global-trading-skills"
+            },
+            {
+              "id": 57,
+              "title": "外贸营销实操",
+              "url": "https://pan.quark.cn/s/7b35c7d3e949",
+              "description": "新外贸形势下的营销实操精品课",
+              "icon": "earth",
+              "resourceName": "外贸营销实操",
+              "resourceCategory": "global-trading-skills"
+            },
+            {
+              "id": 58,
+              "title": "外贸出口退税实操",
+              "url": "https://pan.quark.cn/s/fdd4a00e2525",
+              "description": "外贸出口退税全程教学",
+              "icon": "income-one",
+              "resourceName": "外贸出口退税实操",
+              "resourceCategory": "global-trading-skills"
+            },
+            {
+              "id": 59,
+              "title": "AI+外贸应用实战",
+              "url": "https://pan.quark.cn/s/f006515a03f1",
+              "description": "AI在外贸场景的高效应用课程",
+              "icon": "brain",
+              "resourceName": "AI+外贸应用实战",
+              "resourceCategory": "global-trading-skills"
+            },
+            {
+              "id": 60,
+              "title": "外贸客户精准开发",
+              "url": "https://pan.quark.cn/s/7749b857437e",
+              "description": "外贸精准开发客户N种技巧",
+              "icon": "people-plus-one",
+              "resourceName": "外贸客户精准开发",
+              "resourceCategory": "global-trading-skills"
+            },
+            {
+              "id": 61,
+              "title": "开发客户商务谈单实战",
+              "url": "https://pan.quark.cn/s/cac12e1e8d51",
+              "description": "外贸获客成交教学",
+              "icon": "people-plus-one",
+              "resourceName": "开发客户商务谈单实战",
+              "resourceCategory": "global-trading-skills"
+            },
+            {
+              "id": 62,
+              "title": "独立站EDM邮件营销",
+              "url": "https://pan.quark.cn/s/b55918f922a8",
+              "description": "独立站邮件营销全攻略",
+              "icon": "email-push",
+              "resourceName": "独立站EDM邮件营销",
+              "resourceCategory": "global-trading-skills"
+            },
+            {
+              "id": 63,
+              "title": "Snovio初阶课程",
+              "url": "https://pan.quark.cn/s/0a4e125d2c51",
+              "description": "外贸客户开发教程实战",
+              "icon": "people-plus-one",
+              "resourceName": "Snovio初阶课程",
+              "resourceCategory": "global-trading-skills"
+            },
+            {
+              "id": 64,
+              "title": "亚马逊广告高阶课",
+              "url": "https://pan.quark.cn/s/7b9f0064232e",
+              "description": "教你成为亚马逊广告实战高手",
+              "icon": "ad",
+              "resourceName": "亚马逊广告高阶课",
+              "resourceCategory": "global-trading-skills"
+            },
+            {
+              "id": 65,
+              "title": "谷歌广告投放课",
+              "url": "https://pan.quark.cn/s/f4e943781b53",
+              "description": "谷歌广告从零到精通",
+              "icon": "ad",
+              "resourceName": "谷歌广告投放课",
+              "resourceCategory": "global-trading-skills"
+            },
+            {
+              "id": 66,
+              "title": "阿里国际站运营课",
+              "url": "https://pan.quark.cn/s/b0834bf6937f",
+              "description": "阿里国际站运营全攻略",
+              "icon": "alibaba",
+              "resourceName": "阿里国际站运营课",
+              "resourceCategory": "global-trading-skills"
+            },
+            {
+              "id": 67,
+              "title": "速卖通运营全流程",
+              "url": "https://pan.quark.cn/s/9974df82654d",
+              "description": "从零教你做速卖通运营",
+              "icon": "aliexpress",
+              "resourceName": "速卖通运营全流程",
+              "resourceCategory": "global-trading-skills"
+            },
+            {
+              "id": 68,
+              "title": "亚马逊运营教学",
+              "url": "https://pan.quark.cn/s/c098daff1bf4",
+              "description": "亚马逊最新规则解密及出单技巧",
+              "icon": "amazon",
+              "resourceName": "亚马逊运营教学",
+              "resourceCategory": "global-trading-skills"
+            },
+            {
+              "id": 69,
+              "title": "Ozon跨境电商运营",
+              "url": "https://pan.quark.cn/s/f5974721e251",
+              "description": "Ozon运营全套学习课",
+              "icon": "ozon",
+              "resourceName": "Ozon跨境电商运营",
+              "resourceCategory": "global-trading-skills"
+            },
+            {
+              "id": 70,
+              "title": "WordPress独立站运营",
+              "url": "https://pan.quark.cn/s/4965f88d3c29",
+              "description": "WP外贸独立站建站全流程",
+              "icon": "wordpress",
+              "resourceName": "WordPress独立站运营",
+              "resourceCategory": "global-trading-skills"
+            }
+          ],
+          "id": 5,
+          "children": []
+        },
+        {
+          "name": "销售技能",
+          "slug": "sales-skills",
+          "resources": [
+            {
+              "id": 71,
+              "title": "销售如何搞定人",
+              "url": "https://pan.quark.cn/s/fe22ec1ebccc",
+              "description": "销售实战技巧攻略",
+              "icon": "user-business",
+              "resourceName": "销售如何搞定人",
+              "resourceCategory": "sales-skills"
+            },
+            {
+              "id": 72,
+              "title": "28天销售高手训练营",
+              "url": "https://pan.quark.cn/s/c160b944db93",
+              "description": "销售成交教学全流程",
+              "icon": "user-business",
+              "resourceName": "28天销售高手训练营",
+              "resourceCategory": "sales-skills"
+            },
+            {
+              "id": 73,
+              "title": "高手谈判与成交技巧",
+              "url": "https://pan.quark.cn/s/4f65cb809c61",
+              "description": "销售高手实操教学",
+              "icon": "enquire",
+              "resourceName": "高手谈判与成交技巧",
+              "resourceCategory": "sales-skills"
+            },
+            {
+              "id": 74,
+              "title": "谈判技巧20讲",
+              "url": "https://pan.quark.cn/s/213d7ddb1e02",
+              "description": "成交谈判技巧培训",
+              "icon": "enquire",
+              "resourceName": "谈判技巧20讲",
+              "resourceCategory": "sales-skills"
+            },
+            {
+              "id": 75,
+              "title": "沟通谈判术",
+              "url": "https://pan.quark.cn/s/4e315a66a9c4",
+              "description": "商务谈判的技巧讲解",
+              "icon": "communication2",
+              "resourceName": "沟通谈判术",
+              "resourceCategory": "sales-skills"
+            },
+            {
+              "id": 76,
+              "title": "科学销售系统课",
+              "url": "https://pan.quark.cn/s/5104b638f84d",
+              "description": "解决销售中最难的挖需问题",
+              "icon": "sales-report",
+              "resourceName": "科学销售系统课",
+              "resourceCategory": "sales-skills"
+            }
+          ],
+          "id": 6,
+          "children": []
+        },
+        {
+          "name": "代码技能",
+          "slug": "coding-skills",
+          "resources": [
+            {
+              "id": 77,
+              "title": "Mysql基础入门课",
+              "url": "https://pan.quark.cn/s/366ac4e48ef2",
+              "description": "6天掌握Mysql基础视频",
+              "icon": "mysql",
+              "resourceName": "Mysql基础入门课",
+              "resourceCategory": "coding-skills"
+            },
+            {
+              "id": 78,
+              "title": "Python入门到进阶",
+              "url": "https://pan.quark.cn/s/cec04caae57d",
+              "description": "Python400集大型视频带源码",
+              "icon": "python",
+              "resourceName": "Python入门到进阶",
+              "resourceCategory": "coding-skills"
+            },
+            {
+              "id": 79,
+              "title": "Python数据分析",
+              "url": "https://pan.quark.cn/s/9a234128aac9",
+              "description": "轻松入门Python数据分析",
+              "icon": "python",
+              "resourceName": "Python数据分析",
+              "resourceCategory": "coding-skills"
+            },
+            {
+              "id": 80,
+              "title": "Python爬虫训练营",
+              "url": "https://pan.quark.cn/s/6c9d9b79c3a5",
+              "description": "Python爬虫入门到实战",
+              "icon": "python",
+              "resourceName": "Python爬虫训练营",
+              "resourceCategory": "coding-skills"
+            },
+            {
+              "id": 81,
+              "title": "Pytorch入门实战",
+              "url": "https://pan.quark.cn/s/4e8a2b0880c0",
+              "description": "零基础入门深度学习Pytorch",
+              "icon": "pytorch",
+              "resourceName": "Pytorch入门实战",
+              "resourceCategory": "coding-skills"
+            },
+            {
+              "id": 82,
+              "title": "Go语言基础课",
+              "url": "https://pan.quark.cn/s/744d7664ff47",
+              "description": "GO语言从入门到实战演练",
+              "icon": "go",
+              "resourceName": "Go语言基础课",
+              "resourceCategory": "coding-skills"
+            },
+            {
+              "id": 83,
+              "title": "IOS应用开发入门",
+              "url": "https://pan.quark.cn/s/3d415385a723",
+              "description": "从0开发一款iOS App",
+              "icon": "appstore",
+              "resourceName": "IOS应用开发入门",
+              "resourceCategory": "coding-skills"
+            },
+            {
+              "id": 84,
+              "title": "微信小程序教程",
+              "url": "https://pan.quark.cn/s/d4735cd8a4f8",
+              "description": "带你从零搭建微信小程序",
+              "icon": "weixin-mini-app",
+              "resourceName": "微信小程序教程",
+              "resourceCategory": "coding-skills"
+            },
+            {
+              "id": 85,
+              "title": "微信小游戏制作",
+              "url": "https://pan.quark.cn/s/200e6c7c8dda",
+              "description": "零基础学会微信小游戏制作",
+              "icon": "weixin-games",
+              "resourceName": "微信小游戏制作",
+              "resourceCategory": "coding-skills"
+            },
+            {
+              "id": 86,
+              "title": "知识付费网站搭建",
+              "url": "https://pan.quark.cn/s/9aa2b53bdfc5",
+              "description": "手把手教知识付费网站搭建",
+              "icon": "page",
+              "resourceName": "知识付费网站搭建",
+              "resourceCategory": "coding-skills"
+            },
+            {
+              "id": 87,
+              "title": "小区物业管理系统设计",
+              "url": "https://pan.quark.cn/s/2d92ce0cd6bd",
+              "description": "物业管理系统开发实战",
+              "icon": "system",
+              "resourceName": "小区物业管理系统设计",
+              "resourceCategory": "coding-skills"
+            },
+            {
+              "id": 88,
+              "title": "在线支付开发",
+              "url": "https://pan.quark.cn/s/4d6ff075f77f",
+              "description": "在线支付功能搭建带源码",
+              "icon": "alipay",
+              "resourceName": "在线支付开发",
+              "resourceCategory": "coding-skills"
+            },
+            {
+              "id": 89,
+              "title": "Vue3源码解析",
+              "url": "https://pan.quark.cn/s/57ede04170c6",
+              "description": "高手教学打造自己的Vue3框架",
+              "icon": "vue",
+              "resourceName": "Vue3源码解析",
+              "resourceCategory": "coding-skills"
+            }
+          ],
+          "id": 7,
+          "children": []
+        },
+        {
+          "name": "运营增长",
+          "slug": "operations-growth",
+          "resources": [
+            {
+              "id": 90,
+              "title": "互联网运营新手课",
+              "url": "https://pan.quark.cn/s/a6a5d7db9be9",
+              "description": "全方位带你了解互联网运营",
+              "icon": "operation",
+              "resourceName": "互联网运营新手课",
+              "resourceCategory": "operations-growth"
+            },
+            {
+              "id": 91,
+              "title": "裂变营销设计教学",
+              "url": "https://pan.quark.cn/s/10e52eb0fae0",
+              "description": "裂变营销快速解决企业获客难题",
+              "icon": "blockchain",
+              "resourceName": "裂变营销设计教学",
+              "resourceCategory": "operations-growth"
+            },
+            {
+              "id": 92,
+              "title": "实体商家精准获客",
+              "url": "https://pan.quark.cn/s/4f389611f9fd",
+              "description": "实体商家线上获客实战",
+              "icon": "shop",
+              "resourceName": "实体商家精准获客",
+              "resourceCategory": "operations-growth"
+            },
+            {
+              "id": 93,
+              "title": "品牌独立站推广",
+              "url": "https://pan.quark.cn/s/13c073f3eedc",
+              "description": "品牌独立站推广策略与教学",
+              "icon": "web-page",
+              "resourceName": "品牌独立站推广",
+              "resourceCategory": "operations-growth"
+            },
+            {
+              "id": 94,
+              "title": "微信群私域运营",
+              "url": "https://pan.quark.cn/s/fcd57f0b4c49",
+              "description": "微信群私域营销全攻略",
+              "icon": "wechat",
+              "resourceName": "微信群私域运营",
+              "resourceCategory": "operations-growth"
+            },
+            {
+              "id": 95,
+              "title": "团购直播话术教程",
+              "url": "https://pan.quark.cn/s/f29fca7d9526",
+              "description": "直播间话术整理干货合集",
+              "icon": "facetime",
+              "resourceName": "团购直播话术教程",
+              "resourceCategory": "operations-growth"
+            },
+            {
+              "id": 96,
+              "title": "AI文案写作",
+              "url": "https://pan.quark.cn/s/b5ea42327edd",
+              "description": "AI文案写作实战演练",
+              "icon": "repair",
+              "resourceName": "AI文案写作",
+              "resourceCategory": "operations-growth"
+            },
+            {
+              "id": 97,
+              "title": "小红书电商运营",
+              "url": "https://pan.quark.cn/s/a2874a13dacd",
+              "description": "小红书电商运营从入门到精通",
+              "icon": "xiaohongshu",
+              "resourceName": "小红书电商运营",
+              "resourceCategory": "operations-growth"
+            },
+            {
+              "id": 98,
+              "title": "小红书私域获客",
+              "url": "https://pan.quark.cn/s/43bb8ba20fcc",
+              "description": "小红书私域获客系统训练营干货",
+              "icon": "xiaohongshu",
+              "resourceName": "小红书私域获客",
+              "resourceCategory": "operations-growth"
+            },
+            {
+              "id": 99,
+              "title": "小红书引流矩阵",
+              "url": "https://pan.quark.cn/s/edcde9be0792",
+              "description": "小红书引流矩阵建设指南",
+              "icon": "xiaohongshu",
+              "resourceName": "小红书引流矩阵",
+              "resourceCategory": "operations-growth"
+            },
+            {
+              "id": 100,
+              "title": "小马宋营销实践课",
+              "url": "https://pan.quark.cn/s/9be513edf87f",
+              "description": "名师带你提升营销技能",
+              "icon": "personal-collection",
+              "resourceName": "小马宋营销实践课",
+              "resourceCategory": "operations-growth"
+            },
+            {
+              "id": 101,
+              "title": "抖音电商客服培训",
+              "url": "https://pan.quark.cn/s/4b421b251ff6",
+              "description": "0基础小白客服进阶教程",
+              "icon": "tiktok",
+              "resourceName": "抖音电商客服培训",
+              "resourceCategory": "operations-growth"
+            },
+            {
+              "id": 102,
+              "title": "商业分析全攻略",
+              "url": "https://pan.quark.cn/s/f09854ac59a9",
+              "description": "用数据分析方法解决商业问题",
+              "icon": "market-analysis",
+              "resourceName": "商业分析全攻略",
+              "resourceCategory": "operations-growth"
+            }
+          ],
+          "id": 8,
+          "children": []
+        },
+        {
+          "name": "人事财务",
+          "slug": "hr-finance",
+          "resources": [
+            {
+              "id": 103,
+              "title": "HR面试识人技巧",
+              "url": "https://pan.quark.cn/s/b510c6c05b14",
+              "description": "全方位讲解面试识人方法",
+              "icon": "preview-open",
+              "resourceName": "HR面试识人技巧",
+              "resourceCategory": "hr-finance"
+            },
+            {
+              "id": 104,
+              "title": "手把手教HR尽调",
+              "url": "https://pan.quark.cn/s/7bcbfb5d27b7",
+              "description": "HR背调尽调全攻略教学",
+              "icon": "history-query",
+              "resourceName": "手把手教HR尽调",
+              "resourceCategory": "hr-finance"
+            },
+            {
+              "id": 105,
+              "title": "HR大全攻略秘籍80册",
+              "url": "https://pan.quark.cn/s/0964b77db395",
+              "description": "HR工作全方位细节教学",
+              "icon": "user-to-user-transmission",
+              "resourceName": "HR大全攻略秘籍80册",
+              "resourceCategory": "hr-finance"
+            },
+            {
+              "id": 106,
+              "title": "辞退技巧PPT工具包",
+              "url": "https://pan.quark.cn/s/849c09ddf822",
+              "description": "员工辞退流程与技巧",
+              "icon": "people-delete-one",
+              "resourceName": "辞退技巧PPT工具包",
+              "resourceCategory": "hr-finance"
+            },
+            {
+              "id": 107,
+              "title": "简历制作技巧",
+              "url": "https://pan.quark.cn/s/1392bd5e9284",
+              "description": "做出成功让HR心动的个人简历",
+              "icon": "file-staff",
+              "resourceName": "简历制作技巧",
+              "resourceCategory": "hr-finance"
+            },
+            {
+              "id": 108,
+              "title": "财务报表分析技能课",
+              "url": "https://pan.quark.cn/s/8c2836e234d0",
+              "description": "财务报表分析基础教学",
+              "icon": "analysis",
+              "resourceName": "财务报表分析技能课",
+              "resourceCategory": "hr-finance"
+            },
+            {
+              "id": 109,
+              "title": "全盘财务处理与报税",
+              "url": "https://pan.quark.cn/s/dc48ba8fa8a8",
+              "description": "全盘账务处理与报税讲解",
+              "icon": "deposit",
+              "resourceName": "全盘财务处理与报税",
+              "resourceCategory": "hr-finance"
+            }
+          ],
+          "id": 9,
+          "children": []
+        },
+        {
+          "name": "文档技能",
+          "slug": "documentation-skills",
+          "resources": [
+            {
+              "id": 110,
+              "title": "Excel入门到进阶",
+              "url": "https://pan.quark.cn/s/ad635618dc38",
+              "description": "36节课Excel小白变高手",
+              "icon": "excel",
+              "resourceName": "Excel入门到进阶",
+              "resourceCategory": "documentation-skills"
+            },
+            {
+              "id": 111,
+              "title": "PowerPoint基础教学",
+              "url": "https://pan.quark.cn/s/17fdefb0ef9d",
+              "description": "PPT入门基础教学视频",
+              "icon": "powerpoint",
+              "resourceName": "PowerPoint基础教学",
+              "resourceCategory": "documentation-skills"
+            },
+            {
+              "id": 112,
+              "title": "AI+PPT实战攻略",
+              "url": "https://pan.quark.cn/s/69008eb63402",
+              "description": "教你用AI制作出色PPT",
+              "icon": "powerpoint",
+              "resourceName": "AI+PPT实战攻略",
+              "resourceCategory": "documentation-skills"
+            },
+            {
+              "id": 113,
+              "title": "Word基础教学",
+              "url": "https://pan.quark.cn/s/db650d2e206a",
+              "description": "Word入门基础用法教学",
+              "icon": "word",
+              "resourceName": "Word基础教学",
+              "resourceCategory": "documentation-skills"
+            },
+            {
+              "id": 114,
+              "title": "总结汇报型PPT专项课",
+              "url": "https://pan.quark.cn/s/ed9977b31ba7",
+              "description": "PPT总结汇报技巧全掌握",
+              "icon": "ppt",
+              "resourceName": "总结汇报型PPT专项课",
+              "resourceCategory": "documentation-skills"
+            },
+            {
+              "id": 115,
+              "title": "思维导图掌握与学习",
+              "url": "https://pan.quark.cn/s/5fa11a2c6012",
+              "description": "3小时带你变身思维导图达人",
+              "icon": "mindmap-map",
+              "resourceName": "思维导图掌握与学习",
+              "resourceCategory": "documentation-skills"
+            },
+            {
+              "id": 116,
+              "title": "Notion上手到精通",
+              "url": "https://pan.quark.cn/s/e8097e46efb9",
+              "description": "Notion入门+搭建实战演练",
+              "icon": "notion",
+              "resourceName": "Notion上手到精通",
+              "resourceCategory": "documentation-skills"
+            }
+          ],
+          "id": 10,
+          "children": []
+        }
+      ],
+      "id": 2,
+      "resources": []
+    },
+    {
+      "name": "职场工具",
+      "slug": "tools-for-work",
+      "children": [
+        {
+          "name": "运营管理",
+          "slug": "operations-management",
+          "resources": [
+            {
+              "id": 117,
+              "title": "200套专业财务表格",
+              "url": "https://pan.quark.cn/s/d596ae5ec3b5",
+              "description": "覆盖企业财务各个方面",
+              "icon": "file-excel",
+              "resourceName": "200套专业财务表格",
+              "resourceCategory": "operations-management"
+            },
+            {
+              "id": 118,
+              "title": "2100个Excel表格模板",
+              "url": "https://pan.quark.cn/s/b803198a2da1",
+              "description": "财务/生产/行政各类表格",
+              "icon": "file-excel",
+              "resourceName": "2100个Excel表格模板",
+              "resourceCategory": "operations-management"
+            },
+            {
+              "id": 119,
+              "title": "Excel函数宝典",
+              "url": "https://pan.quark.cn/s/7282833f002d",
+              "description": "自动化表格模版大合集",
+              "icon": "file-excel",
+              "resourceName": "Excel函数宝典",
+              "resourceCategory": "operations-management"
+            },
+            {
+              "id": 120,
+              "title": "2900+企业日常管理表",
+              "url": "https://pan.quark.cn/s/bd6ed8e19b50",
+              "description": "企业管理全方位表格模版",
+              "icon": "file-excel",
+              "resourceName": "2900+企业日常管理表",
+              "resourceCategory": "operations-management"
+            },
+            {
+              "id": 121,
+              "title": "双十一活动运营表格",
+              "url": "https://pan.quark.cn/s/622d8c5b98a3",
+              "description": "电商运营干货表格模版",
+              "icon": "commodity",
+              "resourceName": "双十一活动运营表格",
+              "resourceCategory": "operations-management"
+            },
+            {
+              "id": 122,
+              "title": "电商会计对账模板",
+              "url": "https://pan.quark.cn/s/46227fa59e2f",
+              "description": "电商行业财务模版合集",
+              "icon": "commodity",
+              "resourceName": "电商会计对账模板",
+              "resourceCategory": "operations-management"
+            },
+            {
+              "id": 123,
+              "title": "个人效率提升模版",
+              "url": "https://pan.quark.cn/s/0729e307c955",
+              "description": "450套个人工作管理表格",
+              "icon": "plan",
+              "resourceName": "个人效率提升模版",
+              "resourceCategory": "operations-management"
+            },
+            {
+              "id": 124,
+              "title": "300+套分类电子手账笔记",
+              "url": "https://pan.quark.cn/s/ce307e3cbdef",
+              "description": "多功能手账笔记模版",
+              "icon": "notebook-one2",
+              "resourceName": "300+套分类电子手账笔记",
+              "resourceCategory": "operations-management"
+            }
+          ],
+          "id": 12,
+          "children": []
+        },
+        {
+          "name": "汇报演示",
+          "slug": "presentation",
+          "resources": [
+            {
+              "id": 125,
+              "title": "20000+PPT付费模板",
+              "url": "https://pan.quark.cn/s/846453171777",
+              "description": "2万个高质量PPT模版合集",
+              "icon": "slide-two",
+              "resourceName": "20000+PPT付费模板",
+              "resourceCategory": "presentation"
+            },
+            {
+              "id": 126,
+              "title": "PPT模板500套",
+              "url": "https://pan.quark.cn/s/43e49d4a3053",
+              "description": "科技/商务风模版合集",
+              "icon": "slide-two",
+              "resourceName": "PPT模板500套",
+              "resourceCategory": "presentation"
+            },
+            {
+              "id": 127,
+              "title": "48套情人节PPT",
+              "url": "https://pan.quark.cn/s/8dc115bb8270",
+              "description": "情人节主题模版合集",
+              "icon": "slide-two",
+              "resourceName": "48套情人节PPT",
+              "resourceCategory": "presentation"
+            },
+            {
+              "id": 128,
+              "title": "剪辑素材资源",
+              "url": "https://pan.quark.cn/s/72c7136fd45b",
+              "description": "各类高清视频剪辑素材",
+              "icon": "edit-movie",
+              "resourceName": "剪辑素材资源",
+              "resourceCategory": "presentation"
+            },
+            {
+              "id": 129,
+              "title": "60款国潮古风背景",
+              "url": "https://pan.quark.cn/s/cf7451d47227",
+              "description": "国风视频背景素材年会适用",
+              "icon": "chinese-pavilion2",
+              "resourceName": "60款国潮古风背景",
+              "resourceCategory": "presentation"
+            },
+            {
+              "id": 130,
+              "title": "妇女节宣传海报PSD",
+              "url": "https://pan.quark.cn/s/53b7cf68099d",
+              "description": "妇女节主题宣传图源文件",
+              "icon": "adobe-photoshop2",
+              "resourceName": "妇女节宣传海报PSD",
+              "resourceCategory": "presentation"
+            }
+          ],
+          "id": 13,
+          "children": []
+        },
+        {
+          "name": "行政管理",
+          "slug": "administration",
+          "resources": [
+            {
+              "id": 131,
+              "title": "各类国企通用公文模板",
+              "url": "https://pan.quark.cn/s/c29730da4431",
+              "description": "标准国企通用公文模版全集",
+              "icon": "agreement",
+              "resourceName": "各类国企通用公文模板",
+              "resourceCategory": "administration"
+            },
+            {
+              "id": 132,
+              "title": "各类合同合集",
+              "url": "https://pan.quark.cn/s/d3e41882adf2",
+              "description": "全行业合同模版大全",
+              "icon": "editor",
+              "resourceName": "各类合同合集",
+              "resourceCategory": "administration"
+            },
+            {
+              "id": 133,
+              "title": "岗位面试题库合集",
+              "url": "https://pan.quark.cn/s/42581bb03800",
+              "description": "各岗位面试题库大全",
+              "icon": "appointment",
+              "resourceName": "岗位面试题库合集",
+              "resourceCategory": "administration"
+            },
+            {
+              "id": 134,
+              "title": "HR必备表格工具包",
+              "url": "https://pan.quark.cn/s/880f1008b172",
+              "description": "500+份人力工作模版文件",
+              "icon": "toolkit",
+              "resourceName": "HR必备表格工具包",
+              "resourceCategory": "administration"
+            },
+            {
+              "id": 135,
+              "title": "最全年终工作神器",
+              "url": "https://pan.quark.cn/s/dfda44e23775",
+              "description": "年终奖/考核/调薪/评优方案集",
+              "icon": "online-meeting",
+              "resourceName": "最全年终工作神器",
+              "resourceCategory": "administration"
+            },
+            {
+              "id": 136,
+              "title": "创意年会策划全套方案",
+              "url": "https://pan.quark.cn/s/fb5dcc4c3e69",
+              "description": "年会全流程策划方案模板",
+              "icon": "family",
+              "resourceName": "创意年会策划全套方案",
+              "resourceCategory": "administration"
+            },
+            {
+              "id": 137,
+              "title": "500套婚礼策划资料",
+              "url": "https://pan.quark.cn/s/edd304d52b07",
+              "description": "婚庆策划全流程方案参考",
+              "icon": "diamond",
+              "resourceName": "500套婚礼策划资料",
+              "resourceCategory": "administration"
+            },
+            {
+              "id": 138,
+              "title": "证件照素材合集",
+              "url": "https://pan.quark.cn/s/bdfd907343fc",
+              "description": "超全证件照素材资源",
+              "icon": "user-positioning",
+              "resourceName": "证件照素材合集",
+              "resourceCategory": "administration"
+            },
+            {
+              "id": 139,
+              "title": "140款精美荣誉证书",
+              "url": "https://pan.quark.cn/s/ad83a884ae7d",
+              "description": "颁奖年会用各种荣誉证书素材",
+              "icon": "certificate",
+              "resourceName": "140款精美荣誉证书",
+              "resourceCategory": "administration"
+            }
+          ],
+          "id": 14,
+          "children": []
+        },
+        {
+          "name": "行业资料",
+          "slug": "industry-resources",
+          "resources": [
+            {
+              "id": 140,
+              "title": "大厂员工手册",
+              "url": "https://pan.quark.cn/s/652ac459eabc",
+              "description": "国外大厂员工手册学习",
+              "icon": "doc-detail",
+              "resourceName": "大厂员工手册",
+              "resourceCategory": "industry-resources"
+            },
+            {
+              "id": 141,
+              "title": "各行各业运营知识地图",
+              "url": "https://pan.quark.cn/s/f260cbac1785",
+              "description": "300+行业运营流程知识整理",
+              "icon": "map-distance",
+              "resourceName": "各行各业运营知识地图",
+              "resourceCategory": "industry-resources"
+            },
+            {
+              "id": 142,
+              "title": "思维导图模板合集",
+              "url": "https://pan.quark.cn/s/e1fa35a8ca1a",
+              "description": "331个高质量Xmind模板",
+              "icon": "mind-mapping",
+              "resourceName": "思维导图模板合集",
+              "resourceCategory": "industry-resources"
+            },
+            {
+              "id": 143,
+              "title": "远程工作手册",
+              "url": "https://pan.quark.cn/s/f07a4cc55c7d",
+              "description": "远程工作流程技巧学习",
+              "icon": "doc-detail",
+              "resourceName": "远程工作手册",
+              "resourceCategory": "industry-resources"
+            },
+            {
+              "id": 144,
+              "title": "小红书运营总监工作模型",
+              "url": "https://pan.quark.cn/s/d472ca2267ed",
+              "description": "小红书高管亲传爆款秘籍",
+              "icon": "bookshelf2",
+              "resourceName": "小红书运营总监工作模型",
+              "resourceCategory": "industry-resources"
+            },
+            {
+              "id": 145,
+              "title": "老乡鸡菜品溯源报告",
+              "url": "https://pan.quark.cn/s/89a178340a7f",
+              "description": "学习大厂供应链知识",
+              "icon": "doc-detail",
+              "resourceName": "老乡鸡菜品溯源报告",
+              "resourceCategory": "industry-resources"
+            },
+            {
+              "id": 146,
+              "title": "游戏传播方案参考",
+              "url": "https://pan.quark.cn/s/ab16f3d11ee8",
+              "description": "一些较早的游戏营销案例合集",
+              "icon": "game-console",
+              "resourceName": "游戏传播方案参考",
+              "resourceCategory": "industry-resources"
+            },
+            {
+              "id": 147,
+              "title": "重点行业报告合集",
+              "url": "https://pan.quark.cn/s/17bcd7246141",
+              "description": "历年重点行业报告汇总",
+              "icon": "book-one",
+              "resourceName": "重点行业报告合集",
+              "resourceCategory": "industry-resources"
+            }
+          ],
+          "id": 15,
+          "children": []
+        },
+        {
+          "name": "职场神器",
+          "slug": "work-hacker-tools",
+          "resources": [
+            {
+              "id": 148,
+              "title": "COZE扣子工作流",
+              "url": "https://pan.quark.cn/s/4f85967a8c61",
+              "description": "100+COZE工作流合集",
+              "icon": "connection-arrow",
+              "resourceName": "COZE扣子工作流",
+              "resourceCategory": "work-hacker-tools"
+            },
+            {
+              "id": 149,
+              "title": "AI证照生成器",
+              "url": "https://pan.quark.cn/s/5ac4efd344fa",
+              "description": "AI生成高质量证件照省时省心",
+              "icon": "user-positioning2",
+              "resourceName": "AI证照生成器",
+              "resourceCategory": "work-hacker-tools"
+            },
+            {
+              "id": 150,
+              "title": "EasySpider",
+              "url": "https://pan.quark.cn/s/ee02964953b9",
+              "description": "点点鼠标就能完成数据抓取",
+              "icon": "spider",
+              "resourceName": "EasySpider",
+              "resourceCategory": "work-hacker-tools"
+            },
+            {
+              "id": 151,
+              "title": "XHS-Spider",
+              "url": "https://pan.quark.cn/s/cd4f1f6a223f",
+              "description": "小红书帖子数据抓取工具",
+              "icon": "spider",
+              "resourceName": "XHS-Spider",
+              "resourceCategory": "work-hacker-tools"
+            },
+            {
+              "id": 152,
+              "title": "飞搜侠",
+              "url": "https://pan.quark.cn/s/d9cb5037847c",
+              "description": "一键检索全网公开飞书文档",
+              "icon": "lark",
+              "resourceName": "飞搜侠",
+              "resourceCategory": "work-hacker-tools"
+            },
+            {
+              "id": 153,
+              "title": "MapLead Scraper",
+              "url": "https://pan.quark.cn/s/9425b7906694",
+              "description": "外贸神器谷歌地图信息抓取",
+              "icon": "googlemaps",
+              "resourceName": "MapLead Scraper",
+              "resourceCategory": "work-hacker-tools"
+            },
+            {
+              "id": 154,
+              "title": "GeekGeekRun",
+              "url": "https://pan.quark.cn/s/4d165d03ef78",
+              "description": "Boss直聘自动化求职神器",
+              "icon": "user-positioning2",
+              "resourceName": "GeekGeekRun",
+              "resourceCategory": "work-hacker-tools"
+            },
+            {
+              "id": 155,
+              "title": "Umi-OCR",
+              "url": "https://pan.quark.cn/s/f1cff922efbb",
+              "description": "离线批量文字识别工具",
+              "icon": "scanning",
+              "resourceName": "Umi-OCR",
+              "resourceCategory": "work-hacker-tools"
+            },
+            {
+              "id": 156,
+              "title": "微信对话生成器",
+              "url": "https://pan.quark.cn/s/4a943e41e25e",
+              "description": "营销广告图制作神器",
+              "icon": "wechat2",
+              "resourceName": "微信对话生成器",
+              "resourceCategory": "work-hacker-tools"
+            },
+            {
+              "id": 157,
+              "title": "AI抠图工具",
+              "url": "https://pan.quark.cn/s/fe4805830ff6",
+              "description": "本地离线使用AI抠图工具",
+              "icon": "screenshot-one",
+              "resourceName": "AI抠图工具",
+              "resourceCategory": "work-hacker-tools"
+            },
+            {
+              "id": 158,
+              "title": "手写模拟器",
+              "url": "https://pan.quark.cn/s/2317b2b2f4bf",
+              "description": "自动生成手写稿应对SB检查",
+              "icon": "writing-fluently",
+              "resourceName": "手写模拟器",
+              "resourceCategory": "work-hacker-tools"
+            }
+          ],
+          "id": 16,
+          "children": []
+        }
+      ],
+      "id": 11,
+      "resources": []
+    },
+    {
+      "name": "A I 奇技",
+      "slug": "community",
+      "resources": [
+        {
+          "id": 159,
+          "title": "AI数字人制作",
+          "url": "https://pan.quark.cn/s/3dc1aaa0f14e",
+          "description": "零基础AI数字人制作教程",
+          "icon": "robot-one2",
+          "resourceName": "AI数字人制作",
+          "resourceCategory": "community"
+        },
+        {
+          "id": 160,
+          "title": "AI电影制作教学",
+          "url": "https://pan.quark.cn/s/d748a87d74eb",
+          "description": "AI电影制作实操教学",
+          "icon": "movie",
+          "resourceName": "AI电影制作教学",
+          "resourceCategory": "community"
+        },
+        {
+          "id": 161,
+          "title": "AI影视解说",
+          "url": "https://pan.quark.cn/s/61fe6bad86f5",
+          "description": "教你用AI量产影视解说文案",
+          "icon": "theater",
+          "resourceName": "AI影视解说",
+          "resourceCategory": "community"
+        },
+        {
+          "id": 162,
+          "title": "AI复活照片",
+          "url": "https://pan.quark.cn/s/f3432618a237",
+          "description": "修复老照片+秒变视频",
+          "icon": "picture-one",
+          "resourceName": "AI复活照片",
+          "resourceCategory": "community"
+        },
+        {
+          "id": 163,
+          "title": "AI虚拟模特电商图",
+          "url": "https://pan.quark.cn/s/66b8c052d8da",
+          "description": "AI模特电商图量产教学",
+          "icon": "picture-one",
+          "resourceName": "AI虚拟模特电商图",
+          "resourceCategory": "community"
+        },
+        {
+          "id": 164,
+          "title": "AI绘画课程",
+          "url": "https://pan.quark.cn/s/1ecf7451ecd1",
+          "description": "COMFYUI+PS工作流课程",
+          "icon": "platte",
+          "resourceName": "AI绘画课程",
+          "resourceCategory": "community"
+        },
+        {
+          "id": 165,
+          "title": "零基础AI编程",
+          "url": "https://pan.quark.cn/s/f2f1213456fe",
+          "description": "零基础编程+开发变现产品",
+          "icon": "instruction",
+          "resourceName": "零基础AI编程",
+          "resourceCategory": "community"
+        },
+        {
+          "id": 166,
+          "title": "ASMR切水果视频",
+          "url": "https://pan.quark.cn/s/7a605879efe6",
+          "description": "教你制作网红切水果ASMR视频",
+          "icon": "apple-one",
+          "resourceName": "ASMR切水果视频",
+          "resourceCategory": "community"
+        },
+        {
+          "id": 167,
+          "title": "AI小红书图文带货",
+          "url": "https://pan.quark.cn/s/576e482e5aa6",
+          "description": "AI批量生产图文带货商品",
+          "icon": "weixin-market",
+          "resourceName": "AI小红书图文带货",
+          "resourceCategory": "community"
+        },
+        {
+          "id": 168,
+          "title": "AI图文带货实战",
+          "url": "https://pan.quark.cn/s/cd17efdc359d",
+          "description": "AI电商图文带货攻略",
+          "icon": "weixin-market",
+          "resourceName": "AI图文带货实战",
+          "resourceCategory": "community"
+        },
+        {
+          "id": 169,
+          "title": "AI写作全攻略",
+          "url": "https://pan.quark.cn/s/9478ebf778f0",
+          "description": "教你用AI量产爆文",
+          "icon": "add-text-two",
+          "resourceName": "AI写作全攻略",
+          "resourceCategory": "community"
+        },
+        {
+          "id": 170,
+          "title": "AI写作全链路",
+          "url": "https://pan.quark.cn/s/9e70722c4722",
+          "description": "AI+飞书多维表格量产爆款文案",
+          "icon": "add-text-two",
+          "resourceName": "AI写作全链路",
+          "resourceCategory": "community"
+        },
+        {
+          "id": 171,
+          "title": "Coze工作流教学",
+          "url": "https://pan.quark.cn/s/f6dfb2d05265",
+          "description": "COZE工作流从零讲解教学",
+          "icon": "connection-arrow2",
+          "resourceName": "Coze工作流教学",
+          "resourceCategory": "community"
+        },
+        {
+          "id": 172,
+          "title": "ComfyUI系统课",
+          "url": "https://pan.quark.cn/s/8889140455bc",
+          "description": "ComfyUI系统教学课程",
+          "icon": "connection-arrow2",
+          "resourceName": "ComfyUI系统课",
+          "resourceCategory": "community"
+        },
+        {
+          "id": 173,
+          "title": "AI全域变现实战",
+          "url": "https://pan.quark.cn/s/0a6fe1356452",
+          "description": "教你用AI实现各种副业变现",
+          "icon": "consume",
+          "resourceName": "AI全域变现实战",
+          "resourceCategory": "community"
+        },
+        {
+          "id": 174,
+          "title": "AI自媒体变现实操",
+          "url": "https://pan.quark.cn/s/32a2beb77f21",
+          "description": "AI+自媒体变现思路教学",
+          "icon": "consume",
+          "resourceName": "AI自媒体变现实操",
+          "resourceCategory": "community"
+        },
+        {
+          "id": 175,
+          "title": "高质量AI指令合集",
+          "url": "https://pan.quark.cn/s/d1b8087f87f4",
+          "description": "高质量Ai指令+教程合集",
+          "icon": "terminal",
+          "resourceName": "高质量AI指令合集",
+          "resourceCategory": "community"
+        },
+        {
+          "id": 176,
+          "title": "Deepseek入门到精通",
+          "url": "https://pan.quark.cn/s/9ca866d6d351",
+          "description": "清华大学出品Deepseek课堂",
+          "icon": "deepseek",
+          "resourceName": "Deepseek入门到精通",
+          "resourceCategory": "community"
+        }
+      ],
+      "id": 17,
+      "children": []
+    },
+    {
+      "name": "副业教学",
+      "slug": "side-hustle-teaching",
+      "children": [
+        {
+          "name": "实体副业",
+          "slug": "physical-side-hustle",
+          "resources": [
+            {
+              "id": 177,
+              "title": "早餐摆摊开店创业教程",
+              "url": "https://pan.quark.cn/s/b484a86e2036",
+              "description": "各类包点粥粉面食早点教学",
+              "icon": "bowl",
+              "resourceName": "早餐摆摊开店创业教程",
+              "resourceCategory": "physical-side-hustle"
+            },
+            {
+              "id": 178,
+              "title": "烧烤店经营全套资料大合集",
+              "url": "https://pan.quark.cn/s/3bb8a84a5f0a",
+              "description": "从开店备料到烧烤技法全程讲解",
+              "icon": "barbecue",
+              "resourceName": "烧烤店经营全套资料大合集",
+              "resourceCategory": "physical-side-hustle"
+            },
+            {
+              "id": 179,
+              "title": "原味牛杂摆摊开店攻略",
+              "url": "https://pan.quark.cn/s/9314789fddb1",
+              "description": "教你如何从零开始开间牛杂档",
+              "icon": "barbecue",
+              "resourceName": "原味牛杂摆摊开店攻略",
+              "resourceCategory": "physical-side-hustle"
+            },
+            {
+              "id": 180,
+              "title": "餐饮连锁店选址攻略",
+              "url": "https://pan.quark.cn/s/33b1d5909510",
+              "description": "教你科学选址少走弯路",
+              "icon": "hot-pot",
+              "resourceName": "餐饮连锁店选址攻略",
+              "resourceCategory": "physical-side-hustle"
+            },
+            {
+              "id": 181,
+              "title": "外卖认知颠覆课",
+              "url": "https://pan.quark.cn/s/556168275e1d",
+              "description": "教你如何打造外卖爆单餐饮店",
+              "icon": "hamburger",
+              "resourceName": "外卖认知颠覆课",
+              "resourceCategory": "physical-side-hustle"
+            },
+            {
+              "id": 182,
+              "title": "小餐饮小吃行业创业培训",
+              "url": "https://pan.quark.cn/s/d540d5b8862a",
+              "description": "手把手教学如何开展小餐饮生意",
+              "icon": "hamburger",
+              "resourceName": "小餐饮小吃行业创业培训",
+              "resourceCategory": "physical-side-hustle"
+            },
+            {
+              "id": 183,
+              "title": "抖音同城引流进阶",
+              "url": "https://pan.quark.cn/s/2620aefb9ca2",
+              "description": "教你用线上流量为线下赋能",
+              "icon": "tiktok3",
+              "resourceName": "抖音同城引流进阶",
+              "resourceCategory": "physical-side-hustle"
+            },
+            {
+              "id": 184,
+              "title": "门店合伙经营模式教学",
+              "url": "https://pan.quark.cn/s/8aa6f80a7e05",
+              "description": "全合伙新模式从超级单店到连锁",
+              "icon": "booth",
+              "resourceName": "门店合伙经营模式教学",
+              "resourceCategory": "physical-side-hustle"
+            }
+          ],
+          "id": 19,
+          "children": []
+        },
+        {
+          "name": "电商副业",
+          "slug": "ecommerce-side-hustle",
+          "resources": [
+            {
+              "id": 185,
+              "title": "从零开始做外贸教程",
+              "url": "https://pan.quark.cn/s/1fb3defea53f",
+              "description": "保姆级小白学跨境外贸教程",
+              "icon": "cruise",
+              "resourceName": "从零开始做外贸教程",
+              "resourceCategory": "ecommerce-side-hustle"
+            },
+            {
+              "id": 186,
+              "title": "超详细小白跨境外贸教程",
+              "url": "https://pan.quark.cn/s/7b76d6c0b789",
+              "description": "从小白到精通手把手教你做跨境",
+              "icon": "cruise",
+              "resourceName": "超详细小白跨境外贸教程",
+              "resourceCategory": "ecommerce-side-hustle"
+            },
+            {
+              "id": 187,
+              "title": "一人出海实战课",
+              "url": "https://pan.quark.cn/s/a469cbda2831",
+              "description": "单人跨境贸易基础教学",
+              "icon": "cruise",
+              "resourceName": "一人出海实战课",
+              "resourceCategory": "ecommerce-side-hustle"
+            },
+            {
+              "id": 188,
+              "title": "从零开始做手机配件外贸",
+              "url": "https://pan.quark.cn/s/e8cb41941a36",
+              "description": "手机配件行业出海保姆课程",
+              "icon": "iphone",
+              "resourceName": "从零开始做手机配件外贸",
+              "resourceCategory": "ecommerce-side-hustle"
+            },
+            {
+              "id": 189,
+              "title": "电商运营小白课",
+              "url": "https://pan.quark.cn/s/9975bb8ed4ee",
+              "description": "手把手教你如何做一个电商店",
+              "icon": "shopping-bag2",
+              "resourceName": "电商运营小白课",
+              "resourceCategory": "ecommerce-side-hustle"
+            },
+            {
+              "id": 190,
+              "title": "Shopee基础运营实操",
+              "url": "https://pan.quark.cn/s/732e4f4dbef1",
+              "description": "Shopee开店零基础教学",
+              "icon": "shopee",
+              "resourceName": "Shopee基础运营实操",
+              "resourceCategory": "ecommerce-side-hustle"
+            },
+            {
+              "id": 191,
+              "title": "TikTok跨境电商运营",
+              "url": "https://pan.quark.cn/s/8bb0f2af2547",
+              "description": "教你从零开始做TK电商",
+              "icon": "tiktok2",
+              "resourceName": "TikTok跨境电商运营",
+              "resourceCategory": "ecommerce-side-hustle"
+            },
+            {
+              "id": 192,
+              "title": "TikTok跨境电商实战",
+              "url": "https://pan.quark.cn/s/d0ef498a9375",
+              "description": "手把手教你低成本启动海外市场",
+              "icon": "tiktok2",
+              "resourceName": "TikTok跨境电商实战",
+              "resourceCategory": "ecommerce-side-hustle"
+            },
+            {
+              "id": 193,
+              "title": "小红书虚拟电商课",
+              "url": "https://pan.quark.cn/s/0eee6ee3c7af",
+              "description": "小红书电商基础教学讲解",
+              "icon": "shopping-bag2",
+              "resourceName": "小红书虚拟电商课",
+              "resourceCategory": "ecommerce-side-hustle"
+            },
+            {
+              "id": 194,
+              "title": "小红书电商笔记带货课",
+              "url": "https://pan.quark.cn/s/0a8f3bf26b15",
+              "description": "小红书电商带货技巧全解析",
+              "icon": "shopping-bag2",
+              "resourceName": "小红书电商笔记带货课",
+              "resourceCategory": "ecommerce-side-hustle"
+            },
+            {
+              "id": 195,
+              "title": "淘宝开店0基础全套课程",
+              "url": "https://pan.quark.cn/s/438476f2be39",
+              "description": "淘宝开店从零开始完整教学",
+              "icon": "taobao2",
+              "resourceName": "淘宝开店0基础全套课程",
+              "resourceCategory": "ecommerce-side-hustle"
+            },
+            {
+              "id": 196,
+              "title": "虚拟资源变现实战",
+              "url": "https://pan.quark.cn/s/90ec12616934",
+              "description": "教你如何利用虚拟资源稳定变现",
+              "icon": "file-zip",
+              "resourceName": "虚拟资源变现实战",
+              "resourceCategory": "ecommerce-side-hustle"
+            }
+          ],
+          "id": 20,
+          "children": []
+        },
+        {
+          "name": "自媒变现",
+          "slug": "social-media-monetization",
+          "resources": [
+            {
+              "id": 197,
+              "title": "读书类社媒号运营",
+              "url": "https://pan.quark.cn/s/697bb6091523",
+              "description": "0基础入门读书账号运营课程",
+              "icon": "book-open2",
+              "resourceName": "读书类社媒号运营",
+              "resourceCategory": "social-media-monetization"
+            },
+            {
+              "id": 198,
+              "title": "玄学赛道社媒运营",
+              "url": "https://pan.quark.cn/s/2b9620e1d209",
+              "description": "教你快速跨入暴利命理行业",
+              "icon": "chinese-pavilion3",
+              "resourceName": "玄学赛道社媒运营",
+              "resourceCategory": "social-media-monetization"
+            },
+            {
+              "id": 199,
+              "title": "国学赛道社媒变现",
+              "url": "https://pan.quark.cn/s/ec6ef62b8c31",
+              "description": "国学赛道从0到1实战教程",
+              "icon": "chinese-pavilion3",
+              "resourceName": "国学赛道社媒变现",
+              "resourceCategory": "social-media-monetization"
+            },
+            {
+              "id": 200,
+              "title": "教育招生短视频实战",
+              "url": "https://pan.quark.cn/s/f6c53034499a",
+              "description": "利用短视频实现校区变现",
+              "icon": "preschool",
+              "resourceName": "教育招生短视频实战",
+              "resourceCategory": "social-media-monetization"
+            },
+            {
+              "id": 201,
+              "title": "萌宠类短视频运营",
+              "url": "https://pan.quark.cn/s/0a0ac1ec6fb9",
+              "description": "萌宠好物带货基础到进阶",
+              "icon": "dog",
+              "resourceName": "萌宠类短视频运营",
+              "resourceCategory": "social-media-monetization"
+            },
+            {
+              "id": 202,
+              "title": "情Q用品电商带货",
+              "url": "https://pan.quark.cn/s/ebec776786a3",
+              "description": "情Q用品电商直播带货教学",
+              "icon": "swimsuit",
+              "resourceName": "情Q用品电商带货",
+              "resourceCategory": "social-media-monetization"
+            },
+            {
+              "id": 203,
+              "title": "摄影师IP运营",
+              "url": "https://pan.quark.cn/s/98e574014579",
+              "description": "教你如何运营摄影师社媒+变现",
+              "icon": "camera",
+              "resourceName": "摄影师IP运营",
+              "resourceCategory": "social-media-monetization"
+            },
+            {
+              "id": 204,
+              "title": "小红书手工饰品带货",
+              "url": "https://pan.quark.cn/s/04b903912c72",
+              "description": "小红书手工饰品带货变现课程",
+              "icon": "diamond-necklace",
+              "resourceName": "小红书手工饰品带货",
+              "resourceCategory": "social-media-monetization"
+            },
+            {
+              "id": 205,
+              "title": "网络课程制作与分销",
+              "url": "https://pan.quark.cn/s/fb63d7d638b0",
+              "description": "手把手保姆级实操教你录课卖课",
+              "icon": "hands2",
+              "resourceName": "网络课程制作与分销",
+              "resourceCategory": "social-media-monetization"
+            },
+            {
+              "id": 206,
+              "title": "支付宝短视频变现",
+              "url": "https://pan.quark.cn/s/427fb6aee553",
+              "description": "支付宝短视频快速起号变现",
+              "icon": "video2",
+              "resourceName": "支付宝短视频变现",
+              "resourceCategory": "social-media-monetization"
+            },
+            {
+              "id": 207,
+              "title": "网文小说通关课",
+              "url": "https://pan.quark.cn/s/1d686d4c1175",
+              "description": "教你写网文获得平台签约",
+              "icon": "fanqiexiaoshuo",
+              "resourceName": "网文小说通关课",
+              "resourceCategory": "social-media-monetization"
+            },
+            {
+              "id": 208,
+              "title": "零基础写作变现",
+              "url": "https://pan.quark.cn/s/49e49d5c58e4",
+              "description": "手把手教你零基础写作赚钱",
+              "icon": "write",
+              "resourceName": "零基础写作变现",
+              "resourceCategory": "social-media-monetization"
+            },
+            {
+              "id": 209,
+              "title": "知识付费创业教程",
+              "url": "https://pan.quark.cn/s/c4153fae12db",
+              "description": "知识付费赛道创业全程教学",
+              "icon": "book-open2",
+              "resourceName": "知识付费创业教程",
+              "resourceCategory": "social-media-monetization"
+            },
+            {
+              "id": 210,
+              "title": "小红书商单谈判技巧",
+              "url": "https://pan.quark.cn/s/73a7088fbaca",
+              "description": "博主必备商单谈判技能教学",
+              "icon": "people-speak3",
+              "resourceName": "小红书商单谈判技巧",
+              "resourceCategory": "social-media-monetization"
+            },
+            {
+              "id": 211,
+              "title": "觉醒之旅文案模型",
+              "url": "https://pan.quark.cn/s/bc37fbbd2dcb",
+              "description": "教你用小故事制造大爆文",
+              "icon": "paragraph-alphabet",
+              "resourceName": "觉醒之旅文案模型",
+              "resourceCategory": "social-media-monetization"
+            }
+          ],
+          "id": 21,
+          "children": []
+        },
+        {
+          "name": "财商提升",
+          "slug": "financial-literacy",
+          "resources": [
+            {
+              "id": 212,
+              "title": "全国进货渠道大全",
+              "url": "https://pan.quark.cn/s/6981dd45cf0f",
+              "description": "各类货品进货厂家渠道整理",
+              "icon": "commodity2",
+              "resourceName": "全国进货渠道大全",
+              "resourceCategory": "financial-literacy"
+            },
+            {
+              "id": 213,
+              "title": "人生亏钱指南",
+              "url": "https://pan.quark.cn/s/6945b0d0b285",
+              "description": "亏钱踩坑案例合集值得学习反省",
+              "icon": "compass-one",
+              "resourceName": "人生亏钱指南",
+              "resourceCategory": "financial-literacy"
+            },
+            {
+              "id": 214,
+              "title": "生财有术知识星球整理",
+              "url": "https://pan.quark.cn/s/717a4a3cc299",
+              "description": "生财有术社群副业知识整理",
+              "icon": "book-open",
+              "resourceName": "生财有术知识星球整理",
+              "resourceCategory": "financial-literacy"
+            }
+          ],
+          "id": 22,
+          "children": []
+        }
+      ],
+      "id": 18,
+      "resources": []
+    },
+    {
+      "name": "升学教辅",
+      "slug": "K12-education",
+      "children": [
+        {
+          "name": "高等教育",
+          "slug": "college-education",
+          "resources": [
+            {
+              "id": 215,
+              "title": "考研资源大全",
+              "url": "https://pan.quark.cn/s/247d38c7a8ba",
+              "description": "考研教辅网课真题集",
+              "icon": "bachelor-cap",
+              "resourceName": "考研资源大全",
+              "resourceCategory": "college-education"
+            },
+            {
+              "id": 216,
+              "title": "专升本考试",
+              "url": "https://pan.quark.cn/s/b4d177af77a4",
+              "description": "各省专升本复习资料",
+              "icon": "school",
+              "resourceName": "专升本考试",
+              "resourceCategory": "college-education"
+            },
+            {
+              "id": 217,
+              "title": "耶鲁公开课",
+              "url": "https://pan.quark.cn/s/9bbc5a3fe567",
+              "description": "耶鲁大学公开课合集",
+              "icon": "blackboard",
+              "resourceName": "耶鲁公开课",
+              "resourceCategory": "college-education"
+            },
+            {
+              "id": 218,
+              "title": "高考志愿填报",
+              "url": "https://pan.quark.cn/s/24c9d520d0c8",
+              "description": "高考志愿填报指南大全",
+              "icon": "full-selection",
+              "resourceName": "高考志愿填报",
+              "resourceCategory": "college-education"
+            },
+            {
+              "id": 219,
+              "title": "核心论文写作指南",
+              "url": "https://pan.quark.cn/s/3f974e175da8",
+              "description": "核心论文写作与投稿教学",
+              "icon": "newspaper-folding",
+              "resourceName": "核心论文写作指南",
+              "resourceCategory": "college-education"
+            }
+          ],
+          "id": 24,
+          "children": []
+        },
+        {
+          "name": "中学教育",
+          "slug": "high-school-education",
+          "resources": [
+            {
+              "id": 220,
+              "title": "高中各科笔记",
+              "url": "https://pan.quark.cn/s/76927f07db46",
+              "description": "高中各科学习笔记资料",
+              "icon": "notebook-one",
+              "resourceName": "高中各科笔记",
+              "resourceCategory": "high-school-education"
+            },
+            {
+              "id": 221,
+              "title": "历年高考题",
+              "url": "https://pan.quark.cn/s/f4a2adadce3b",
+              "description": "历年全国各地高考各科真题",
+              "icon": "notes",
+              "resourceName": "历年高考题",
+              "resourceCategory": "high-school-education"
+            },
+            {
+              "id": 222,
+              "title": "高中必刷题",
+              "url": "https://pan.quark.cn/s/ee8c42043b36",
+              "description": "高中各科考点必刷题合集",
+              "icon": "notebook-and-pen",
+              "resourceName": "高中必刷题",
+              "resourceCategory": "high-school-education"
+            },
+            {
+              "id": 223,
+              "title": "清华学霸笔记",
+              "url": "https://pan.quark.cn/s/7a74a6e919dd",
+              "description": "清华学霸高中英语笔记",
+              "icon": "table",
+              "resourceName": "清华学霸笔记",
+              "resourceCategory": "high-school-education"
+            },
+            {
+              "id": 224,
+              "title": "初高中全科课本",
+              "url": "https://pan.quark.cn/s/19bb96b1c368",
+              "description": "初高中新版+老版课本PDF",
+              "icon": "book1",
+              "resourceName": "初高中全科课本",
+              "resourceCategory": "high-school-education"
+            },
+            {
+              "id": 225,
+              "title": "全年级奥数教程",
+              "url": "https://pan.quark.cn/s/bcbdc06e0f8a",
+              "description": "1~12年级奥数教程大全",
+              "icon": "formula",
+              "resourceName": "全年级奥数教程",
+              "resourceCategory": "high-school-education"
+            },
+            {
+              "id": 226,
+              "title": "初中全科笔记",
+              "url": "https://pan.quark.cn/s/8aff247b9926",
+              "description": "25年秋初中全科知识笔记",
+              "icon": "classroom",
+              "resourceName": "初中全科笔记",
+              "resourceCategory": "high-school-education"
+            },
+            {
+              "id": 227,
+              "title": "初中全科黄冈卷",
+              "url": "https://pan.quark.cn/s/82dc1b6268ab",
+              "description": "初中全科目黄冈全优卷",
+              "icon": "document-folder",
+              "resourceName": "初中全科黄冈卷",
+              "resourceCategory": "high-school-education"
+            }
+          ],
+          "id": 25,
+          "children": []
+        },
+        {
+          "name": "小学教育",
+          "slug": "elementary-education",
+          "resources": [
+            {
+              "id": 228,
+              "title": "小学全科笔记",
+              "url": "https://pan.quark.cn/s/851c23e2fa4a",
+              "description": "小学全科全年级资料大全",
+              "icon": "file-cabinet",
+              "resourceName": "小学全科笔记",
+              "resourceCategory": "elementary-education"
+            },
+            {
+              "id": 229,
+              "title": "小学课本电子版",
+              "url": "https://pan.quark.cn/s/19bb96b1c368",
+              "description": "小学全年级新版+老版课本PDF",
+              "icon": "book2",
+              "resourceName": "小学课本电子版",
+              "resourceCategory": "elementary-education"
+            },
+            {
+              "id": 230,
+              "title": "小学绘本课堂全套",
+              "url": "https://pan.quark.cn/s/4308c46880d0",
+              "description": "小学绘本课堂练习册全套",
+              "icon": "bookshelf",
+              "resourceName": "小学绘本课堂全套",
+              "resourceCategory": "elementary-education"
+            },
+            {
+              "id": 231,
+              "title": "全年级古诗动画",
+              "url": "https://pan.quark.cn/s/76783f14596c",
+              "description": "1-9年级古诗动画合集",
+              "icon": "chinese-pavilion",
+              "resourceName": "全年级古诗动画",
+              "resourceCategory": "elementary-education"
+            },
+            {
+              "id": 232,
+              "title": "小学家长AI必修",
+              "url": "https://pan.quark.cn/s/af53daaa7cb3",
+              "description": "小学家长的AI教育必修课",
+              "icon": "robot-one",
+              "resourceName": "小学家长AI必修",
+              "resourceCategory": "elementary-education"
+            },
+            {
+              "id": 233,
+              "title": "自然拼读音标课",
+              "url": "https://pan.quark.cn/s/06aa93cd3d56",
+              "description": "自然拼读音标课全套",
+              "icon": "english",
+              "resourceName": "自然拼读音标课",
+              "resourceCategory": "elementary-education"
+            },
+            {
+              "id": 234,
+              "title": "少儿编程课",
+              "url": "https://pan.quark.cn/s/179127b9ab68",
+              "description": "少儿编程课程集合",
+              "icon": "code",
+              "resourceName": "少儿编程课",
+              "resourceCategory": "elementary-education"
+            },
+            {
+              "id": 235,
+              "title": "少儿围棋课",
+              "url": "https://pan.quark.cn/s/f04e72f7c68c",
+              "description": "少儿围棋1到6段全套课程",
+              "icon": "checkerboard",
+              "resourceName": "少儿围棋课",
+              "resourceCategory": "elementary-education"
+            }
+          ],
+          "id": 26,
+          "children": []
+        },
+        {
+          "name": "学前教育",
+          "slug": "preschool-education",
+          "resources": [
+            {
+              "id": 236,
+              "title": "学前教辅资料",
+              "url": "https://pan.quark.cn/s/4fdc5c87daca",
+              "description": "学前教辅资料超级大汇总",
+              "icon": "baby-one",
+              "resourceName": "学前教辅资料",
+              "resourceCategory": "preschool-education"
+            },
+            {
+              "id": 237,
+              "title": "洪恩幼教资源",
+              "url": "https://pan.quark.cn/s/5a728a4d3414",
+              "description": "洪恩幼儿教育资源合集",
+              "icon": "baby-app",
+              "resourceName": "洪恩幼教资源",
+              "resourceCategory": "preschool-education"
+            },
+            {
+              "id": 238,
+              "title": "儿童绘本集合",
+              "url": "https://pan.quark.cn/s/bd9e8e53d659",
+              "description": "世界优秀儿童绘本集合",
+              "icon": "parenting-book",
+              "resourceName": "儿童绘本集合",
+              "resourceCategory": "preschool-education"
+            },
+            {
+              "id": 239,
+              "title": "英语启蒙影视",
+              "url": "https://pan.quark.cn/s/147339ffa1a1",
+              "description": "1000+英语启蒙影视资源",
+              "icon": "video-one",
+              "resourceName": "英语启蒙影视",
+              "resourceCategory": "preschool-education"
+            },
+            {
+              "id": 240,
+              "title": "儿童科普动画",
+              "url": "https://pan.quark.cn/s/b5478ec09bdc",
+              "description": "儿童科普动画讲透人体",
+              "icon": "people-safe-one",
+              "resourceName": "儿童科普动画",
+              "resourceCategory": "preschool-education"
+            },
+            {
+              "id": 241,
+              "title": "英文西游记动画",
+              "url": "https://pan.quark.cn/s/04d08f665d90",
+              "description": "西游记英文版动画全集",
+              "icon": "monkey",
+              "resourceName": "英文西游记动画",
+              "resourceCategory": "preschool-education"
+            }
+          ],
+          "id": 27,
+          "children": []
+        }
+      ],
+      "id": 23,
+      "resources": []
+    },
+    {
+      "name": "外语证考",
+      "slug": "english-learning",
+      "accent": {
+        "bar": "from-cyan-400 to-purple-500",
+        "dot": "from-cyan-400 to-purple-500",
+        "glow": "text-cyan-400"
+      },
+      "children": [
+        {
+          "name": "等级考试",
+          "slug": "english-level-exams",
+          "accent": {
+            "bar": "from-cyan-400 to-purple-500",
+            "dot": "from-cyan-400 to-purple-500",
+            "glow": "text-cyan-400"
+          },
+          "resources": [
+            {
+              "id": 242,
+              "title": "雅思资料最全合集",
+              "url": "https://pan.quark.cn/s/d116c462d9eb",
+              "description": "最全的雅思真题/教辅/网课整理",
+              "icon": "english2",
+              "resourceName": "雅思资料最全合集",
+              "resourceCategory": "english-level-exams"
+            },
+            {
+              "id": 243,
+              "title": "托福备考资料合集",
+              "url": "https://pan.quark.cn/s/9b8b6c068226",
+              "description": "托福真题/教辅/网课整理",
+              "icon": "english2",
+              "resourceName": "托福备考资料合集",
+              "resourceCategory": "english-level-exams"
+            },
+            {
+              "id": 244,
+              "title": "托业TOEIC备考资料",
+              "url": "https://pan.quark.cn/s/a9e03bc21db8",
+              "description": "托业真题/教辅/技巧整理",
+              "icon": "english2",
+              "resourceName": "托业TOEIC备考资料",
+              "resourceCategory": "english-level-exams"
+            },
+            {
+              "id": 245,
+              "title": "CET四六级资料大全",
+              "url": "https://pan.quark.cn/s/b35ff830bb2b",
+              "description": "超全四六级真题/教辅/网课整理",
+              "icon": "cet",
+              "resourceName": "CET四六级资料大全",
+              "resourceCategory": "english-level-exams"
+            },
+            {
+              "id": 246,
+              "title": "TEM-4英语备考资料",
+              "url": "https://pan.quark.cn/s/4fc5b86db440",
+              "description": "英专四级真题/教辅/网课整理",
+              "icon": "tem",
+              "resourceName": "TEM-4英语备考资料",
+              "resourceCategory": "english-level-exams"
+            },
+            {
+              "id": 247,
+              "title": "TEM-8英语备考资料",
+              "url": "https://pan.quark.cn/s/a3ece763b8bf",
+              "description": "英专八级真题/教辅/网课整理",
+              "icon": "tem",
+              "resourceName": "TEM-8英语备考资料",
+              "resourceCategory": "english-level-exams"
+            },
+            {
+              "id": 248,
+              "title": "考研英语资源大全",
+              "url": "https://pan.quark.cn/s/23c4471ffdf8",
+              "description": "考研英语真题/教辅/网课整理",
+              "icon": "yan",
+              "resourceName": "考研英语资源大全",
+              "resourceCategory": "english-level-exams"
+            },
+            {
+              "id": 249,
+              "title": "GRE备考资料精选",
+              "url": "https://pan.quark.cn/s/2291771b069d",
+              "description": "GRE真题/教辅/网课整理",
+              "icon": "gre",
+              "resourceName": "GRE备考资料精选",
+              "resourceCategory": "english-level-exams"
+            },
+            {
+              "id": 250,
+              "title": "GMAT全科备考资料",
+              "url": "https://pan.quark.cn/s/19dfc48879f6",
+              "description": "GMAT真题/教辅/经验整理",
+              "icon": "gmat",
+              "resourceName": "GMAT全科备考资料",
+              "resourceCategory": "english-level-exams"
+            },
+            {
+              "id": 251,
+              "title": "SAT备考复习资料",
+              "url": "https://pan.quark.cn/s/7bbd524cfd64",
+              "description": "SAT真题/教辅/技巧总结",
+              "icon": "sat",
+              "resourceName": "SAT备考复习资料",
+              "resourceCategory": "english-level-exams"
+            },
+            {
+              "id": 252,
+              "title": "PTE考试备考资料",
+              "url": "https://pan.quark.cn/s/8de20f6fc5d4",
+              "description": "PTE真题/教辅/网课整理",
+              "icon": "pte",
+              "resourceName": "PTE考试备考资料",
+              "resourceCategory": "english-level-exams"
+            },
+            {
+              "id": 253,
+              "title": "BEC商务英语",
+              "url": "https://pan.quark.cn/s/e8ba99b12b2d",
+              "description": "BEC初中高级备考资料大全",
+              "icon": "bec",
+              "resourceName": "BEC商务英语",
+              "resourceCategory": "english-level-exams"
+            },
+            {
+              "id": 254,
+              "title": "CPE考试资料大全",
+              "url": "https://pan.quark.cn/s/55bc0638f111",
+              "description": "CPE试题/教材资料全整理",
+              "icon": "cpe",
+              "resourceName": "CPE考试资料大全",
+              "resourceCategory": "english-level-exams"
+            },
+            {
+              "id": 255,
+              "title": "CAE考试资料大全",
+              "url": "https://pan.quark.cn/s/27635c2cec28",
+              "description": "CAE试题/教材资料全整理",
+              "icon": "cae",
+              "resourceName": "CAE考试资料大全",
+              "resourceCategory": "english-level-exams"
+            },
+            {
+              "id": 256,
+              "title": "FCE考试资料大全",
+              "url": "https://pan.quark.cn/s/ba2865f7dd27",
+              "description": "FCE真题/教辅/网课整理",
+              "icon": "fce",
+              "resourceName": "FCE考试资料大全",
+              "resourceCategory": "english-level-exams"
+            },
+            {
+              "id": 257,
+              "title": "PET考试资料大全",
+              "url": "https://pan.quark.cn/s/3443465b5fec",
+              "description": "PET真题/教辅/网课整理",
+              "icon": "pet",
+              "resourceName": "PET考试资料大全",
+              "resourceCategory": "english-level-exams"
+            },
+            {
+              "id": 258,
+              "title": "KET考试资料大全",
+              "url": "https://pan.quark.cn/s/697650bd9e3b",
+              "description": "KET真题/教辅/网课整理",
+              "icon": "ket",
+              "resourceName": "KET考试资料大全",
+              "resourceCategory": "english-level-exams"
+            },
+            {
+              "id": 259,
+              "title": "CATTI翻译考试资料",
+              "url": "https://pan.quark.cn/s/1cc984ef6e42",
+              "description": "二三级口笔译真题/教辅整理",
+              "icon": "catti",
+              "resourceName": "CATTI翻译考试资料",
+              "resourceCategory": "english-level-exams"
+            },
+            {
+              "id": 260,
+              "title": "DSE香港英语考试资料",
+              "url": "https://pan.quark.cn/s/03831524e575",
+              "description": "DSE英语考试教材/经验整理",
+              "icon": "dse",
+              "resourceName": "DSE香港英语考试资料",
+              "resourceCategory": "english-level-exams"
+            },
+            {
+              "id": 261,
+              "title": "LEC法英备考资料大全",
+              "url": "https://pan.quark.cn/s/409734aa55ad",
+              "description": "法律英语证书考试教辅真题整理",
+              "icon": "lec",
+              "resourceName": "LEC法英备考资料大全",
+              "resourceCategory": "english-level-exams"
+            },
+            {
+              "id": 262,
+              "title": "英语留学相关资料汇总",
+              "url": "https://pan.quark.cn/s/a5a941174e46",
+              "description": "留学流程资料准备全攻略",
+              "icon": "liu",
+              "resourceName": "英语留学相关资料汇总",
+              "resourceCategory": "english-level-exams"
+            }
+          ],
+          "id": 29,
+          "children": []
+        },
+        {
+          "name": "中外教材",
+          "slug": "chinese-and-foreign-textbooks",
+          "accent": {
+            "bar": "from-green-400 to-purple-500",
+            "dot": "from-green-400 to-purple-500",
+            "glow": "text-green-400"
+          },
+          "resources": [
+            {
+              "id": 263,
+              "title": "剑桥英语《Unlock》",
+              "url": "https://pan.quark.cn/s/a3e2f9eecaee",
+              "description": "0-5年级全套教材PDF+音视频",
+              "icon": "english3",
+              "resourceName": "剑桥英语《Unlock》",
+              "resourceCategory": "chinese-and-foreign-textbooks"
+            },
+            {
+              "id": 264,
+              "title": "剑桥英语《Power Up》",
+              "url": "https://pan.quark.cn/s/6819a5919fda",
+              "description": "0-6年级教材/教具/音视频",
+              "icon": "english3",
+              "resourceName": "剑桥英语《Power Up》",
+              "resourceCategory": "chinese-and-foreign-textbooks"
+            },
+            {
+              "id": 265,
+              "title": "剑桥英语《Kid's Box》",
+              "url": "https://pan.quark.cn/s/401af5737f37",
+              "description": "1-6年级学生/教师用书全套",
+              "icon": "english3",
+              "resourceName": "剑桥英语《Kid's Box》",
+              "resourceCategory": "chinese-and-foreign-textbooks"
+            },
+            {
+              "id": 266,
+              "title": "剑桥英语《Think》",
+              "url": "https://pan.quark.cn/s/0740b82d2c49",
+              "description": "0-5年级师生课本/习题/视频",
+              "icon": "english3",
+              "resourceName": "剑桥英语《Think》",
+              "resourceCategory": "chinese-and-foreign-textbooks"
+            },
+            {
+              "id": 267,
+              "title": "牛津英语《Everybody Up》",
+              "url": "https://pan.quark.cn/s/fdeac834ca47",
+              "description": "0-6年级全套教材/习题/音视频",
+              "icon": "english3",
+              "resourceName": "牛津英语《Everybody Up》",
+              "resourceCategory": "chinese-and-foreign-textbooks"
+            },
+            {
+              "id": 268,
+              "title": "美国国家地理《Reach》",
+              "url": "https://pan.quark.cn/s/9425f3456567",
+              "description": "0-5年级全套教材/习题/音视频",
+              "icon": "english3",
+              "resourceName": "美国国家地理《Reach》",
+              "resourceCategory": "chinese-and-foreign-textbooks"
+            },
+            {
+              "id": 269,
+              "title": "DK English全套系列",
+              "url": "https://pan.quark.cn/s/d2f8a35db92b",
+              "description": "DK英语学习系列全套13本",
+              "icon": "english3",
+              "resourceName": "DK English全套系列",
+              "resourceCategory": "chinese-and-foreign-textbooks"
+            },
+            {
+              "id": 270,
+              "title": "English in Use系列",
+              "url": "https://pan.quark.cn/s/b73278e0ea5b",
+              "description": "全套新版+老板教材20本",
+              "icon": "english3",
+              "resourceName": "English in Use系列",
+              "resourceCategory": "chinese-and-foreign-textbooks"
+            },
+            {
+              "id": 271,
+              "title": "美国加州小学教材",
+              "url": "https://pan.quark.cn/s/a4fd1c95ec17",
+              "description": "美国加州语数科原版小学教材",
+              "icon": "english3",
+              "resourceName": "美国加州小学教材",
+              "resourceCategory": "chinese-and-foreign-textbooks"
+            },
+            {
+              "id": 272,
+              "title": "美国幼儿园英语启蒙",
+              "url": "https://pan.quark.cn/s/41ea247a4385",
+              "description": "美国原版幼儿英语启蒙教学",
+              "icon": "english3",
+              "resourceName": "美国幼儿园英语启蒙",
+              "resourceCategory": "chinese-and-foreign-textbooks"
+            },
+            {
+              "id": 273,
+              "title": "RAZ分级阅读绘本全套",
+              "url": "https://pan.quark.cn/s/145c8c2c800d",
+              "description": "全套绘本+习题+音视频资源",
+              "icon": "english3",
+              "resourceName": "RAZ分级阅读绘本全套",
+              "resourceCategory": "chinese-and-foreign-textbooks"
+            },
+            {
+              "id": 274,
+              "title": "OPD牛津图解词典",
+              "url": "https://pan.quark.cn/s/c467fac9ed0f",
+              "description": "原版书+音视频资源合集",
+              "icon": "english3",
+              "resourceName": "OPD牛津图解词典",
+              "resourceCategory": "chinese-and-foreign-textbooks"
+            },
+            {
+              "id": 275,
+              "title": "新概念英语全套",
+              "url": "https://pan.quark.cn/s/f7e9afb05dc8",
+              "description": "全套课本+音视频+网课大合集",
+              "icon": "chinese",
+              "resourceName": "新概念英语全套",
+              "resourceCategory": "chinese-and-foreign-textbooks"
+            },
+            {
+              "id": 276,
+              "title": "全国各地英语课本大全",
+              "url": "https://pan.quark.cn/s/59468449224a",
+              "description": "全国各地各版英语课本收集",
+              "icon": "chinese",
+              "resourceName": "全国各地英语课本大全",
+              "resourceCategory": "chinese-and-foreign-textbooks"
+            },
+            {
+              "id": 277,
+              "title": "90后人教版小学英语书",
+              "url": "https://pan.quark.cn/s/5ee374e3bd9d",
+              "description": "经典教材高清电子版合集",
+              "icon": "chinese",
+              "resourceName": "90后人教版小学英语书",
+              "resourceCategory": "chinese-and-foreign-textbooks"
+            },
+            {
+              "id": 278,
+              "title": "中学英语学习笔记",
+              "url": "https://pan.quark.cn/s/785c85ee17fd",
+              "description": "学霸初高中英语笔记整理",
+              "icon": "chinese",
+              "resourceName": "中学英语学习笔记",
+              "resourceCategory": "chinese-and-foreign-textbooks"
+            },
+            {
+              "id": 279,
+              "title": "历年高考英语听力",
+              "url": "https://pan.quark.cn/s/5bfc861ae923",
+              "description": "高考十年听力真题圈整理",
+              "icon": "chinese",
+              "resourceName": "历年高考英语听力",
+              "resourceCategory": "chinese-and-foreign-textbooks"
+            },
+            {
+              "id": 280,
+              "title": "北京四中高中英语网课",
+              "url": "https://pan.quark.cn/s/c2a8c1186152",
+              "description": "重点高中高考英语冲刺网课",
+              "icon": "chinese",
+              "resourceName": "北京四中高中英语网课",
+              "resourceCategory": "chinese-and-foreign-textbooks"
+            },
+            {
+              "id": 281,
+              "title": "董宇辉高中英语辅导课",
+              "url": "https://pan.quark.cn/s/87acfe601d84",
+              "description": "名师讲解高中英语网课合集",
+              "icon": "chinese",
+              "resourceName": "董宇辉高中英语辅导课",
+              "resourceCategory": "chinese-and-foreign-textbooks"
+            },
+            {
+              "id": 282,
+              "title": "学而思英语学霸手册",
+              "url": "https://pan.quark.cn/s/b010c7b84701",
+              "description": "中学语法整理学霸笔记",
+              "icon": "chinese",
+              "resourceName": "学而思英语学霸手册",
+              "resourceCategory": "chinese-and-foreign-textbooks"
+            }
+          ],
+          "id": 30,
+          "children": []
+        },
+        {
+          "name": "其他资料",
+          "slug": "other-english-resources",
+          "accent": {
+            "bar": "from-amber-400 to-purple-500",
+            "dot": "from-amber-400 to-purple-500",
+            "glow": "text-amber-400"
+          },
+          "resources": [
+            {
+              "id": 283,
+              "title": "外贸商务英语教学",
+              "url": "https://pan.quark.cn/s/5eb0988b4809",
+              "description": "外贸找客到谈单英语教学",
+              "icon": "airplane",
+              "resourceName": "外贸商务英语教学",
+              "resourceCategory": "other-english-resources"
+            },
+            {
+              "id": 284,
+              "title": "外贸英语口语课",
+              "url": "https://pan.quark.cn/s/0716aeace6eb",
+              "description": "258节外贸口语全流程教学",
+              "icon": "airplane",
+              "resourceName": "外贸英语口语课",
+              "resourceCategory": "other-english-resources"
+            },
+            {
+              "id": 285,
+              "title": "商务英语邮件写作",
+              "url": "https://pan.quark.cn/s/f596b793a798",
+              "description": "各类商务邮件写作教学",
+              "icon": "maill-one",
+              "resourceName": "商务英语邮件写作",
+              "resourceCategory": "other-english-resources"
+            },
+            {
+              "id": 286,
+              "title": "出国生存英语教学",
+              "url": "https://pan.quark.cn/s/ac002d544f65",
+              "description": "拆分精讲30天掌握旅行英语",
+              "icon": "airplane",
+              "resourceName": "出国生存英语教学",
+              "resourceCategory": "other-english-resources"
+            },
+            {
+              "id": 287,
+              "title": "海外旅游必备口语",
+              "url": "https://pan.quark.cn/s/89f0a22ed0dc",
+              "description": "2小时学会旅游必备英语",
+              "icon": "airplane",
+              "resourceName": "海外旅游必备口语",
+              "resourceCategory": "other-english-resources"
+            },
+            {
+              "id": 288,
+              "title": "吴彦祖日常英语课",
+              "url": "https://pan.quark.cn/s/0904bfc19be7",
+              "description": "吴彦祖教你日常交流英语",
+              "icon": "shopping",
+              "resourceName": "吴彦祖日常英语课",
+              "resourceCategory": "other-english-resources"
+            },
+            {
+              "id": 289,
+              "title": "保姆级英语语法课",
+              "url": "https://pan.quark.cn/s/aaa37926279a",
+              "description": "超详细教你秒懂整个语法体系",
+              "icon": "baby-one",
+              "resourceName": "保姆级英语语法课",
+              "resourceCategory": "other-english-resources"
+            },
+            {
+              "id": 290,
+              "title": "小白英语口语学习",
+              "url": "https://pan.quark.cn/s/ac1eb0731613",
+              "description": "教你口语学习方法思维技巧",
+              "icon": "baby-taste",
+              "resourceName": "小白英语口语学习",
+              "resourceCategory": "other-english-resources"
+            },
+            {
+              "id": 291,
+              "title": "初学者英语口语课",
+              "url": "https://pan.quark.cn/s/83ba65b57f47",
+              "description": "海外职场与留学场景英语教学",
+              "icon": "preschool2",
+              "resourceName": "初学者英语口语课",
+              "resourceCategory": "other-english-resources"
+            },
+            {
+              "id": 292,
+              "title": "剑桥流利生活口语",
+              "url": "https://pan.quark.cn/s/c169bdc84e06",
+              "description": "剑桥中高级英语口语教学",
+              "icon": "classroom2",
+              "resourceName": "剑桥流利生活口语",
+              "resourceCategory": "other-english-resources"
+            },
+            {
+              "id": 293,
+              "title": "标准美语口音教学",
+              "url": "https://pan.quark.cn/s/13e066ee9ca3",
+              "description": "一个月让你学会标准美语",
+              "icon": "flag-usa",
+              "resourceName": "标准美语口音教学",
+              "resourceCategory": "other-english-resources"
+            },
+            {
+              "id": 294,
+              "title": "TED演讲精听资源",
+              "url": "https://pan.quark.cn/s/89b450d7f68f",
+              "description": "TED演讲视频+文稿资源合集",
+              "icon": "ted",
+              "resourceName": "TED演讲精听资源",
+              "resourceCategory": "other-english-resources"
+            },
+            {
+              "id": 295,
+              "title": "英语外刊精读合集",
+              "url": "https://pan.quark.cn/s/6ad2f81123bf",
+              "description": "2020-2024英语外刊精读资源",
+              "icon": "magazine",
+              "resourceName": "英语外刊精读合集",
+              "resourceCategory": "other-english-resources"
+            },
+            {
+              "id": 296,
+              "title": "听故事背雅思单词",
+              "url": "https://pan.quark.cn/s/d008bb52706e",
+              "description": "100个故事背雅思9400词",
+              "icon": "message-emoji",
+              "resourceName": "听故事背雅思单词",
+              "resourceCategory": "other-english-resources"
+            },
+            {
+              "id": 297,
+              "title": "英语演讲稿合集",
+              "url": "https://pan.quark.cn/s/325f45d86921",
+              "description": "各类演讲稿整理学会专业表达",
+              "icon": "book-one2",
+              "resourceName": "英语演讲稿合集",
+              "resourceCategory": "other-english-resources"
+            },
+            {
+              "id": 298,
+              "title": "英语俚语词典大全",
+              "url": "https://pan.quark.cn/s/d8f63e036c62",
+              "description": "俚语词典合集掌握地道表达",
+              "icon": "book-one2",
+              "resourceName": "英语俚语词典大全",
+              "resourceCategory": "other-english-resources"
+            },
+            {
+              "id": 299,
+              "title": "22000词汇分类速记",
+              "url": "https://pan.quark.cn/s/e1916fe91878",
+              "description": "2万英语单词分类+拆解教学",
+              "icon": "translate",
+              "resourceName": "22000词汇分类速记",
+              "resourceCategory": "other-english-resources"
+            },
+            {
+              "id": 300,
+              "title": "Wordly Wise 3000",
+              "url": "https://pan.quark.cn/s/3b0729c34ebc",
+              "description": "由浅入深掌握3千核心英语词汇",
+              "icon": "translate",
+              "resourceName": "Wordly Wise 3000",
+              "resourceCategory": "other-english-resources"
+            },
+            {
+              "id": 301,
+              "title": "英语词库词书大全",
+              "url": "https://pan.quark.cn/s/7116ebd1f293",
+              "description": "上千本英语词典词库整理",
+              "icon": "book-one2",
+              "resourceName": "英语词库词书大全",
+              "resourceCategory": "other-english-resources"
+            },
+            {
+              "id": 302,
+              "title": "英文启蒙动画大全",
+              "url": "https://pan.quark.cn/s/e8e4f0e5e44b",
+              "description": "1000+部幼儿英文动画合集",
+              "icon": "baby-taste",
+              "resourceName": "英文启蒙动画大全",
+              "resourceCategory": "other-english-resources"
+            },
+            {
+              "id": 303,
+              "title": "BBC少儿幽默科普视频",
+              "url": "https://pan.quark.cn/s/caf361696139",
+              "description": "全套电子书+音视频系列",
+              "icon": "baby-taste",
+              "resourceName": "BBC少儿幽默科普视频",
+              "resourceCategory": "other-english-resources"
+            },
+            {
+              "id": 304,
+              "title": "英文原版童话绘本",
+              "url": "https://pan.quark.cn/s/9783dd4f7763",
+              "description": "150册PDF+音频英文绘本资源",
+              "icon": "sorcerer-hat",
+              "resourceName": "英文原版童话绘本",
+              "resourceCategory": "other-english-resources"
+            },
+            {
+              "id": 305,
+              "title": "Enjoy",
+              "url": "https://pan.quark.cn/s/446309cca44c",
+              "description": "全能AI英语学习助手",
+              "icon": "robot-one3",
+              "resourceName": "Enjoy",
+              "resourceCategory": "other-english-resources"
+            },
+            {
+              "id": 306,
+              "title": "Dwords",
+              "url": "https://pan.quark.cn/s/e37d4e5fe6a5",
+              "description": "弹幕式背单词工具",
+              "icon": "translate",
+              "resourceName": "Dwords",
+              "resourceCategory": "other-english-resources"
+            },
+            {
+              "id": 307,
+              "title": "幕境 MuJing",
+              "url": "https://pan.quark.cn/s/45705aebe320",
+              "description": "将本地美剧小说转成背单词工具",
+              "icon": "translate",
+              "resourceName": "幕境 MuJing",
+              "resourceCategory": "other-english-resources"
+            },
+            {
+              "id": 308,
+              "title": "ToastFish",
+              "url": "https://pan.quark.cn/s/929d9a283b38",
+              "description": "Windows通知栏背单词工具",
+              "icon": "translate",
+              "resourceName": "ToastFish",
+              "resourceCategory": "other-english-resources"
+            }
+          ],
+          "id": 31,
+          "children": []
+        }
+      ],
+      "id": 28,
+      "resources": []
+    },
+    {
+      "name": "兴趣教学",
+      "slug": "hobby-learning",
+      "children": [
+        {
+          "name": "音乐技能",
+          "slug": "music-skills",
+          "resources": [
+            {
+              "id": 309,
+              "title": "钢琴教学",
+              "url": "https://pan.quark.cn/s/34486d58bedb",
+              "description": "钢琴成人零基础速成课程",
+              "icon": "piano",
+              "resourceName": "钢琴教学",
+              "resourceCategory": "music-skills"
+            },
+            {
+              "id": 310,
+              "title": "电子琴教学",
+              "url": "https://pan.quark.cn/s/04ba5dea1c80",
+              "description": "电子琴入门自学全程课",
+              "icon": "piano",
+              "resourceName": "电子琴教学",
+              "resourceCategory": "music-skills"
+            },
+            {
+              "id": 311,
+              "title": "电吉他教学",
+              "url": "https://pan.quark.cn/s/ec43d0117c70",
+              "description": "小白入门电吉他详细教学",
+              "icon": "electric-guitar",
+              "resourceName": "电吉他教学",
+              "resourceCategory": "music-skills"
+            },
+            {
+              "id": 312,
+              "title": "木吉他教学",
+              "url": "https://pan.quark.cn/s/548a9b36aac3",
+              "description": "吉他系统教程小白到大神",
+              "icon": "guitar",
+              "resourceName": "木吉他教学",
+              "resourceCategory": "music-skills"
+            },
+            {
+              "id": 313,
+              "title": "架子鼓教学",
+              "url": "https://pan.quark.cn/s/36f98819b7b6",
+              "description": "从零开始学架子鼓课程",
+              "icon": "drum",
+              "resourceName": "架子鼓教学",
+              "resourceCategory": "music-skills"
+            },
+            {
+              "id": 314,
+              "title": "小提琴教学",
+              "url": "https://pan.quark.cn/s/ece21b4c389d",
+              "description": "0基础成人小提琴保姆级教学",
+              "icon": "violin",
+              "resourceName": "小提琴教学",
+              "resourceCategory": "music-skills"
+            },
+            {
+              "id": 315,
+              "title": "古筝教学",
+              "url": "https://pan.quark.cn/s/dc9d2e0c6aa0",
+              "description": "超全古筝教程合集",
+              "icon": "guzheng",
+              "resourceName": "古筝教学",
+              "resourceCategory": "music-skills"
+            },
+            {
+              "id": 316,
+              "title": "二胡教学",
+              "url": "https://pan.quark.cn/s/65d386c59bb6",
+              "description": "超全二胡自学教程合集",
+              "icon": "erhu",
+              "resourceName": "二胡教学",
+              "resourceCategory": "music-skills"
+            },
+            {
+              "id": 317,
+              "title": "陶笛教学",
+              "url": "https://pan.quark.cn/s/aa48073b0c59",
+              "description": "零基础学陶笛教程",
+              "icon": "ocarina",
+              "resourceName": "陶笛教学",
+              "resourceCategory": "music-skills"
+            },
+            {
+              "id": 318,
+              "title": "王力宏唱歌教程",
+              "url": "https://pan.quark.cn/s/3df6f4655630",
+              "description": "王力宏在线教你学唱歌",
+              "icon": "microphone",
+              "resourceName": "王力宏唱歌教程",
+              "resourceCategory": "music-skills"
+            },
+            {
+              "id": 319,
+              "title": "美声系统课程",
+              "url": "https://pan.quark.cn/s/610c7f0f41f7",
+              "description": "20节零基础学美声系统课程",
+              "icon": "sing",
+              "resourceName": "美声系统课程",
+              "resourceCategory": "music-skills"
+            },
+            {
+              "id": 320,
+              "title": "唱歌声乐技巧",
+              "url": "https://pan.quark.cn/s/25f88f7b4d04",
+              "description": "最全声乐唱歌技巧视唱练耳课程",
+              "icon": "sing",
+              "resourceName": "唱歌声乐技巧",
+              "resourceCategory": "music-skills"
+            },
+            {
+              "id": 321,
+              "title": "国乐通识课",
+              "url": "https://pan.quark.cn/s/0c5e3b885885",
+              "description": "方锦龙大师教你国乐通识",
+              "icon": "pipa",
+              "resourceName": "国乐通识课",
+              "resourceCategory": "music-skills"
+            },
+            {
+              "id": 322,
+              "title": "乐理自学课程",
+              "url": "https://pan.quark.cn/s/eeced0032664",
+              "description": "零基础自学音乐学乐理合集",
+              "icon": "music",
+              "resourceName": "乐理自学课程",
+              "resourceCategory": "music-skills"
+            },
+            {
+              "id": 323,
+              "title": "零基础乐理课",
+              "url": "https://pan.quark.cn/s/e297358babfc",
+              "description": "音乐博士带你从零开始学乐理",
+              "icon": "music",
+              "resourceName": "零基础乐理课",
+              "resourceCategory": "music-skills"
+            }
+          ],
+          "id": 33,
+          "children": []
+        },
+        {
+          "name": "美术摄影",
+          "slug": "artistic-skills",
+          "resources": [
+            {
+              "id": 324,
+              "title": "硬笔书法教学",
+              "url": "https://pan.quark.cn/s/87f8a3cf5a76",
+              "description": "教你零基础写出一手好字",
+              "icon": "writing-fluently2",
+              "resourceName": "硬笔书法教学",
+              "resourceCategory": "artistic-skills"
+            },
+            {
+              "id": 325,
+              "title": "素描绘画教程",
+              "url": "https://pan.quark.cn/s/0a562294ffd8",
+              "description": "素描零基础入门教程合集",
+              "icon": "platte2",
+              "resourceName": "素描绘画教程",
+              "resourceCategory": "artistic-skills"
+            },
+            {
+              "id": 326,
+              "title": "动画角色绘画教程",
+              "url": "https://pan.quark.cn/s/275938c2f69b",
+              "description": "零基础动漫角色绘画课程",
+              "icon": "naruto",
+              "resourceName": "动画角色绘画教程",
+              "resourceCategory": "artistic-skills"
+            },
+            {
+              "id": 327,
+              "title": "无人机航拍教学",
+              "url": "https://pan.quark.cn/s/a30b1773d26d",
+              "description": "零基础学摄影+航拍",
+              "icon": "drone2",
+              "resourceName": "无人机航拍教学",
+              "resourceCategory": "artistic-skills"
+            },
+            {
+              "id": 328,
+              "title": "旅拍Vlog拍摄教学",
+              "url": "https://pan.quark.cn/s/a667c93ca6cd",
+              "description": "从零开始的旅拍Vlog指南",
+              "icon": "selfie",
+              "resourceName": "旅拍Vlog拍摄教学",
+              "resourceCategory": "artistic-skills"
+            },
+            {
+              "id": 329,
+              "title": "风光摄影教学",
+              "url": "https://pan.quark.cn/s/a3acdfae4adb",
+              "description": "风光摄影全能实战教程",
+              "icon": "camera2",
+              "resourceName": "风光摄影教学",
+              "resourceCategory": "artistic-skills"
+            },
+            {
+              "id": 330,
+              "title": "美女摆姿拍照教程",
+              "url": "https://pan.quark.cn/s/66311942f626",
+              "description": "零基础学美女摆姿拍照摄影",
+              "icon": "camera2",
+              "resourceName": "美女摆姿拍照教程",
+              "resourceCategory": "artistic-skills"
+            },
+            {
+              "id": 331,
+              "title": "青春少女拍摄指南",
+              "url": "https://pan.quark.cn/s/b478a7b77baf",
+              "description": "从零教你拍青春风人像摄影",
+              "icon": "camera2",
+              "resourceName": "青春少女拍摄指南",
+              "resourceCategory": "artistic-skills"
+            },
+            {
+              "id": 332,
+              "title": "人像精修调色摄影",
+              "url": "https://pan.quark.cn/s/21425801905f",
+              "description": "人像审美精修调色摄影学习课程",
+              "icon": "camera2",
+              "resourceName": "人像精修调色摄影",
+              "resourceCategory": "artistic-skills"
+            },
+            {
+              "id": 333,
+              "title": "美食类短视频拍摄",
+              "url": "https://pan.quark.cn/s/ad7cc5d9654c",
+              "description": "大V教你如何拍摄诱人美食视频",
+              "icon": "cooking",
+              "resourceName": "美食类短视频拍摄",
+              "resourceCategory": "artistic-skills"
+            },
+            {
+              "id": 334,
+              "title": "美食视频手机拍摄",
+              "url": "https://pan.quark.cn/s/4ea699c3dd7b",
+              "description": "教你用手机拍出高质量美食视频",
+              "icon": "cooking",
+              "resourceName": "美食视频手机拍摄",
+              "resourceCategory": "artistic-skills"
+            },
+            {
+              "id": 335,
+              "title": "汽车摄影教学",
+              "url": "https://pan.quark.cn/s/185be677de67",
+              "description": "新手从0基础玩转汽车摄影",
+              "icon": "car",
+              "resourceName": "汽车摄影教学",
+              "resourceCategory": "artistic-skills"
+            },
+            {
+              "id": 336,
+              "title": "手机摄影教学",
+              "url": "https://pan.quark.cn/s/4d4c36a37332",
+              "description": "摄影大师教你成为手机摄影高手",
+              "icon": "phone",
+              "resourceName": "手机摄影教学",
+              "resourceCategory": "artistic-skills"
+            },
+            {
+              "id": 337,
+              "title": "手机摄影技术流",
+              "url": "https://pan.quark.cn/s/a06b51043143",
+              "description": "教你用手机拍摄高品质短视频",
+              "icon": "phone",
+              "resourceName": "手机摄影技术流",
+              "resourceCategory": "artistic-skills"
+            },
+            {
+              "id": 338,
+              "title": "手机拍摄运营实战",
+              "url": "https://pan.quark.cn/s/f63279e718e7",
+              "description": "一部手机拍大片各赛道真实模拟",
+              "icon": "phone",
+              "resourceName": "手机拍摄运营实战",
+              "resourceCategory": "artistic-skills"
+            },
+            {
+              "id": 339,
+              "title": "影视飓风手机摄影课",
+              "url": "https://pan.quark.cn/s/ea4919887859",
+              "description": "8节课用iPhone拍出电影感",
+              "icon": "phone",
+              "resourceName": "影视飓风手机摄影课",
+              "resourceCategory": "artistic-skills"
+            },
+            {
+              "id": 340,
+              "title": "丝滑运镜拍摄技巧",
+              "url": "https://pan.quark.cn/s/986d0169af68",
+              "description": "丝滑运镜剪辑理论实战课",
+              "icon": "monitor",
+              "resourceName": "丝滑运镜拍摄技巧",
+              "resourceCategory": "artistic-skills"
+            },
+            {
+              "id": 341,
+              "title": "Snapseed手机修图教学",
+              "url": "https://pan.quark.cn/s/587910219826",
+              "description": "从入门到精通手机修图高手速成",
+              "icon": "collect-picture",
+              "resourceName": "Snapseed手机修图教学",
+              "resourceCategory": "artistic-skills"
+            },
+            {
+              "id": 342,
+              "title": "自由摄影师实用课",
+              "url": "https://pan.quark.cn/s/1d7f86dc090c",
+              "description": "从摄影技巧到个人运营全程教学",
+              "icon": "camera2",
+              "resourceName": "自由摄影师实用课",
+              "resourceCategory": "artistic-skills"
+            },
+            {
+              "id": 343,
+              "title": "剪映入门教学",
+              "url": "https://pan.quark.cn/s/34966bacae3c",
+              "description": "剪辑调色特效从新手到高手",
+              "icon": "mediaeditor2",
+              "resourceName": "剪映入门教学",
+              "resourceCategory": "artistic-skills"
+            },
+            {
+              "id": 344,
+              "title": "短视频拍摄技巧",
+              "url": "https://pan.quark.cn/s/d4037f4238e1",
+              "description": "短视频拍摄技巧教程合集",
+              "icon": "monitor",
+              "resourceName": "短视频拍摄技巧",
+              "resourceCategory": "artistic-skills"
+            },
+            {
+              "id": 345,
+              "title": "手机沙雕动画制作",
+              "url": "https://pan.quark.cn/s/2cad490d7c99",
+              "description": "全球名校在线课程",
+              "icon": "effects",
+              "resourceName": "手机沙雕动画制作",
+              "resourceCategory": "artistic-skills"
+            }
+          ],
+          "id": 34,
+          "children": []
+        },
+        {
+          "name": "运动体育",
+          "slug": "sports-skills",
+          "resources": [
+            {
+              "id": 346,
+              "title": "网球教程合集",
+              "url": "https://pan.quark.cn/s/9998e8d2819a",
+              "description": "超详细网球新手到高手教学合集",
+              "icon": "tennis",
+              "resourceName": "网球教程合集",
+              "resourceCategory": "sports-skills"
+            },
+            {
+              "id": 347,
+              "title": "羽毛球教程",
+              "url": "https://pan.quark.cn/s/78b1c02390cd",
+              "description": "羽毛球零基础到高手进阶课",
+              "icon": "badminton",
+              "resourceName": "羽毛球教程",
+              "resourceCategory": "sports-skills"
+            },
+            {
+              "id": 348,
+              "title": "跑步教程合集",
+              "url": "https://pan.quark.cn/s/a78a02454e56",
+              "description": "跑步新手到大神全程教学",
+              "icon": "running",
+              "resourceName": "跑步教程合集",
+              "resourceCategory": "sports-skills"
+            },
+            {
+              "id": 349,
+              "title": "乒乓球教学课",
+              "url": "https://pan.quark.cn/s/234f42b28e5c",
+              "description": "乒乓球基础入门教学",
+              "icon": "table-tennis",
+              "resourceName": "乒乓球教学课",
+              "resourceCategory": "sports-skills"
+            },
+            {
+              "id": 350,
+              "title": "台球教学课程",
+              "url": "https://pan.quark.cn/s/31be4651b6ec",
+              "description": "台球1-4级从入门到进阶教学",
+              "icon": "billiards",
+              "resourceName": "台球教学课程",
+              "resourceCategory": "sports-skills"
+            },
+            {
+              "id": 351,
+              "title": "篮球教学合集",
+              "url": "https://pan.quark.cn/s/1830562e2afe",
+              "description": "篮球技术进阶及系统训练教程",
+              "icon": "basketball",
+              "resourceName": "篮球教学合集",
+              "resourceCategory": "sports-skills"
+            },
+            {
+              "id": 352,
+              "title": "足球教学合集",
+              "url": "https://pan.quark.cn/s/174e70336173",
+              "description": "300+集教学从足球小白到高手",
+              "icon": "football",
+              "resourceName": "足球教学合集",
+              "resourceCategory": "sports-skills"
+            },
+            {
+              "id": 353,
+              "title": "游泳教学视频",
+              "url": "https://pan.quark.cn/s/ff96fcdca3ed",
+              "description": "超全各类泳姿教学合集",
+              "icon": "swimming",
+              "resourceName": "游泳教学视频",
+              "resourceCategory": "sports-skills"
+            },
+            {
+              "id": 354,
+              "title": "网红韩舞教程合集",
+              "url": "https://pan.quark.cn/s/46466216a259",
+              "description": "手把手教你跳各种网红舞蹈",
+              "icon": "popdancing",
+              "resourceName": "网红韩舞教程合集",
+              "resourceCategory": "sports-skills"
+            },
+            {
+              "id": 355,
+              "title": "古典舞教程",
+              "url": "https://pan.quark.cn/s/9efd0ea8e410",
+              "description": "古典舞入门教学合集",
+              "icon": "classicaldancing",
+              "resourceName": "古典舞教程",
+              "resourceCategory": "sports-skills"
+            },
+            {
+              "id": 356,
+              "title": "爵士舞教程",
+              "url": "https://pan.quark.cn/s/3b58ce99c7d0",
+              "description": "爵士舞入门教学合集",
+              "icon": "jazzdancing",
+              "resourceName": "爵士舞教程",
+              "resourceCategory": "sports-skills"
+            },
+            {
+              "id": 357,
+              "title": "武术教学合集",
+              "url": "https://pan.quark.cn/s/0caeddcdf9b9",
+              "description": "拳击/咏春/太极各类武术教学",
+              "icon": "kungfu",
+              "resourceName": "武术教学合集",
+              "resourceCategory": "sports-skills"
+            },
+            {
+              "id": 358,
+              "title": "KEEP健身教程",
+              "url": "https://pan.quark.cn/s/f4323fb7c2cb",
+              "description": "KEEP付费精品健身课程合集",
+              "icon": "workout",
+              "resourceName": "KEEP健身教程",
+              "resourceCategory": "sports-skills"
+            },
+            {
+              "id": 359,
+              "title": "圆肩驼背改善课",
+              "url": "https://pan.quark.cn/s/61358dfadf87",
+              "description": "21天改善圆肩驼背特训营",
+              "icon": "thin",
+              "resourceName": "圆肩驼背改善课",
+              "resourceCategory": "sports-skills"
+            },
+            {
+              "id": 360,
+              "title": "健身VIP课程",
+              "url": "https://pan.quark.cn/s/4994b7b74eed",
+              "description": "各类付费健身VIP课程大合集",
+              "icon": "workout",
+              "resourceName": "健身VIP课程",
+              "resourceCategory": "sports-skills"
+            },
+            {
+              "id": 361,
+              "title": "极简围棋入门课",
+              "url": "https://pan.quark.cn/s/a48f7cf0653b",
+              "description": "名师带你快速围棋入门",
+              "icon": "gochess",
+              "resourceName": "极简围棋入门课",
+              "resourceCategory": "sports-skills"
+            },
+            {
+              "id": 362,
+              "title": "轮滑基础教学",
+              "url": "https://pan.quark.cn/s/d342c6d1b04b",
+              "description": "给新手的轮滑入门课",
+              "icon": "rollerskates",
+              "resourceName": "轮滑基础教学",
+              "resourceCategory": "sports-skills"
+            },
+            {
+              "id": 363,
+              "title": "八段锦教学",
+              "url": "https://pan.quark.cn/s/b19a8bed928c",
+              "description": "手把手教你学会打八段锦",
+              "icon": "kungfu",
+              "resourceName": "八段锦教学",
+              "resourceCategory": "sports-skills"
+            }
+          ],
+          "id": 35,
+          "children": []
+        },
+        {
+          "name": "生活技能",
+          "slug": "life-skills",
+          "resources": [
+            {
+              "id": 364,
+              "title": "专业咖啡师课程",
+              "url": "https://pan.quark.cn/s/95701db898b5",
+              "description": "从咖啡设备及花式咖啡的制作",
+              "icon": "coffee",
+              "resourceName": "专业咖啡师课程",
+              "resourceCategory": "life-skills"
+            },
+            {
+              "id": 365,
+              "title": "茶艺课程",
+              "url": "https://pan.quark.cn/s/eeaf2bfe4691",
+              "description": "入门到中级茶艺茶道师教学",
+              "icon": "tea",
+              "resourceName": "茶艺课程",
+              "resourceCategory": "life-skills"
+            },
+            {
+              "id": 366,
+              "title": "钩针毛衣教程",
+              "url": "https://pan.quark.cn/s/e4481ef696cf",
+              "description": "毛衣编织针法花式大全",
+              "icon": "sweater",
+              "resourceName": "钩针毛衣教程",
+              "resourceCategory": "life-skills"
+            },
+            {
+              "id": 367,
+              "title": "花束花艺教程",
+              "url": "https://pan.quark.cn/s/1de9149ef0dc",
+              "description": "各类花束插花包装详细教程",
+              "icon": "flower",
+              "resourceName": "花束花艺教程",
+              "resourceCategory": "life-skills"
+            },
+            {
+              "id": 368,
+              "title": "养猫训猫教程",
+              "url": "https://pan.quark.cn/s/56b7e70fa218",
+              "description": "系统性养猫训猫教学课程",
+              "icon": "cat",
+              "resourceName": "养猫训猫教程",
+              "resourceCategory": "life-skills"
+            },
+            {
+              "id": 369,
+              "title": "养狗训狗教程",
+              "url": "https://pan.quark.cn/s/3d8d88920032",
+              "description": "系统性养狗训狗教学课程",
+              "icon": "dog2",
+              "resourceName": "养狗训狗教程",
+              "resourceCategory": "life-skills"
+            },
+            {
+              "id": 370,
+              "title": "养殖技术教程",
+              "url": "https://pan.quark.cn/s/6c5283f78612",
+              "description": "鸡鸭鹅兔猪牛羊蝎子养殖攻略",
+              "icon": "duck",
+              "resourceName": "养殖技术教程",
+              "resourceCategory": "life-skills"
+            },
+            {
+              "id": 371,
+              "title": "折纸教程大全",
+              "url": "https://pan.quark.cn/s/fc68574741b0",
+              "description": "730份折纸教程打包",
+              "icon": "origami",
+              "resourceName": "折纸教程大全",
+              "resourceCategory": "life-skills"
+            },
+            {
+              "id": 372,
+              "title": "小吃制作教学",
+              "url": "https://pan.quark.cn/s/eec5a1f64f67",
+              "description": "各类小吃甜点制作详细教程",
+              "icon": "bowl",
+              "resourceName": "小吃制作教学",
+              "resourceCategory": "life-skills"
+            },
+            {
+              "id": 373,
+              "title": "居家炒菜教程",
+              "url": "https://pan.quark.cn/s/b7929a19a379",
+              "description": "教你做出各种美味家常菜",
+              "icon": "bowl",
+              "resourceName": "居家炒菜教程",
+              "resourceCategory": "life-skills"
+            },
+            {
+              "id": 374,
+              "title": "超实用家居收纳课",
+              "url": "https://pan.quark.cn/s/1eacadd74229",
+              "description": "专业讲解各类居家收纳方法",
+              "icon": "box",
+              "resourceName": "超实用家居收纳课",
+              "resourceCategory": "life-skills"
+            },
+            {
+              "id": 375,
+              "title": "按摩学课程",
+              "url": "https://pan.quark.cn/s/d36fd6ff4a29",
+              "description": "教你自学到考证成为专业按摩师",
+              "icon": "massage",
+              "resourceName": "按摩学课程",
+              "resourceCategory": "life-skills"
+            },
+            {
+              "id": 376,
+              "title": "大疆无人机维修",
+              "url": "https://pan.quark.cn/s/73d21ba50a55",
+              "description": "实用无人机常见问题维修教学",
+              "icon": "drone3",
+              "resourceName": "大疆无人机维修",
+              "resourceCategory": "life-skills"
+            },
+            {
+              "id": 377,
+              "title": "情感约会教学合集",
+              "url": "https://pan.quark.cn/s/58eb27ad84c7",
+              "description": "相亲约会聊天技巧大全",
+              "icon": "liqueur2",
+              "resourceName": "情感约会教学合集",
+              "resourceCategory": "life-skills"
+            },
+            {
+              "id": 378,
+              "title": "中国手语教程",
+              "url": "https://pan.quark.cn/s/ffaeb1d86784",
+              "description": "零基础学习中国规范手语",
+              "icon": "hand",
+              "resourceName": "中国手语教程",
+              "resourceCategory": "life-skills"
+            },
+            {
+              "id": 379,
+              "title": "超全魔术教学合集",
+              "url": "https://pan.quark.cn/s/874a928a0cc4",
+              "description": "各类型魔术表演教学合集",
+              "icon": "magic",
+              "resourceName": "超全魔术教学合集",
+              "resourceCategory": "life-skills"
+            },
+            {
+              "id": 380,
+              "title": "新手开车教学",
+              "url": "https://pan.quark.cn/s/f58de8429a5c",
+              "description": "开车技术+驾照考试全程攻略",
+              "icon": "car2",
+              "resourceName": "新手开车教学",
+              "resourceCategory": "life-skills"
+            },
+            {
+              "id": 381,
+              "title": "电气工程教学",
+              "url": "https://pan.quark.cn/s/334644958687",
+              "description": "自学电工知识超详细教程",
+              "icon": "lightning",
+              "resourceName": "电气工程教学",
+              "resourceCategory": "life-skills"
+            },
+            {
+              "id": 382,
+              "title": "数码硬件手搓教学",
+              "url": "https://pan.quark.cn/s/1f7c1e7ca999",
+              "description": "手把手教你自制各类硬件",
+              "icon": "pad",
+              "resourceName": "数码硬件手搓教学",
+              "resourceCategory": "life-skills"
+            },
+            {
+              "id": 383,
+              "title": "装修避坑指南",
+              "url": "https://pan.quark.cn/s/19774e7c3499",
+              "description": "教你从选材施工到验房全程避坑",
+              "icon": "brush",
+              "resourceName": "装修避坑指南",
+              "resourceCategory": "life-skills"
+            },
+            {
+              "id": 384,
+              "title": "摩托车维修教程",
+              "url": "https://pan.quark.cn/s/ef2c551f24d0",
+              "description": "摩托车电动车维修指南",
+              "icon": "motor",
+              "resourceName": "摩托车维修教程",
+              "resourceCategory": "life-skills"
+            }
+          ],
+          "id": 36,
+          "children": []
+        },
+        {
+          "name": "美妆穿搭",
+          "slug": "beauty-fashion",
+          "resources": [
+            {
+              "id": 385,
+              "title": "古妆汉服美妆",
+              "url": "https://pan.quark.cn/s/5f46f4ff75db",
+              "description": "汉服美妆零基础教学",
+              "icon": "chinese-woman",
+              "resourceName": "古妆汉服美妆",
+              "resourceCategory": "beauty-fashion"
+            },
+            {
+              "id": 386,
+              "title": "美甲详细教学",
+              "url": "https://pan.quark.cn/s/2552f339010e",
+              "description": "从基础到考证美甲详细教学",
+              "icon": "fingernail",
+              "resourceName": "美甲详细教学",
+              "resourceCategory": "beauty-fashion"
+            },
+            {
+              "id": 387,
+              "title": "编发盘发教程",
+              "url": "https://pan.quark.cn/s/733c9281ff22",
+              "description": "各类编发造型超全合集",
+              "icon": "hair-brush",
+              "resourceName": "编发盘发教程",
+              "resourceCategory": "beauty-fashion"
+            },
+            {
+              "id": 388,
+              "title": "Cosplay妆造教学",
+              "url": "https://pan.quark.cn/s/2ed5c480ef3f",
+              "description": "Coser妆造全套教学课程",
+              "icon": "dress",
+              "resourceName": "Cosplay妆造教学",
+              "resourceCategory": "beauty-fashion"
+            },
+            {
+              "id": 389,
+              "title": "全套化妆教程",
+              "url": "https://pan.quark.cn/s/446e395917ed",
+              "description": "基础到进阶化妆全套教程",
+              "icon": "paint",
+              "resourceName": "全套化妆教程",
+              "resourceCategory": "beauty-fashion"
+            },
+            {
+              "id": 390,
+              "title": "变美化妆大合集",
+              "url": "https://pan.quark.cn/s/42de1d43f733",
+              "description": "超级全的各类化妆教程集",
+              "icon": "paint",
+              "resourceName": "变美化妆大合集",
+              "resourceCategory": "beauty-fashion"
+            },
+            {
+              "id": 391,
+              "title": "毛戈平美妆课程",
+              "url": "https://pan.quark.cn/s/1db145e57e14",
+              "description": "明星美妆导师教你学化妆",
+              "icon": "paint",
+              "resourceName": "毛戈平美妆课程",
+              "resourceCategory": "beauty-fashion"
+            },
+            {
+              "id": 392,
+              "title": "韩国化妆教程",
+              "url": "https://pan.quark.cn/s/ed49e7532616",
+              "description": "80款潮流韩妆教程",
+              "icon": "paint",
+              "resourceName": "韩国化妆教程",
+              "resourceCategory": "beauty-fashion"
+            },
+            {
+              "id": 393,
+              "title": "日常化妆教程",
+              "url": "https://pan.quark.cn/s/ef61452f3e62",
+              "description": "日常简妆化妆技巧教学",
+              "icon": "paint",
+              "resourceName": "日常化妆教程",
+              "resourceCategory": "beauty-fashion"
+            },
+            {
+              "id": 394,
+              "title": "女性必备护肤课",
+              "url": "https://pan.quark.cn/s/215f03ef7ee7",
+              "description": "女性护肤全程教学",
+              "icon": "conditioner",
+              "resourceName": "女性必备护肤课",
+              "resourceCategory": "beauty-fashion"
+            },
+            {
+              "id": 395,
+              "title": "女性各场合穿搭",
+              "url": "https://pan.quark.cn/s/4c115d2ae982",
+              "description": "女性不同场合穿搭教程合集",
+              "icon": "full-dress",
+              "resourceName": "女性各场合穿搭",
+              "resourceCategory": "beauty-fashion"
+            },
+            {
+              "id": 396,
+              "title": "男士穿搭形象课",
+              "url": "https://pan.quark.cn/s/f743d6a34b65",
+              "description": "拯救直男穿搭实用教程",
+              "icon": "clothes-suit",
+              "resourceName": "男士穿搭形象课",
+              "resourceCategory": "beauty-fashion"
+            },
+            {
+              "id": 397,
+              "title": "男生化妆入门",
+              "url": "https://pan.quark.cn/s/a2cce856bafb",
+              "description": "男生化妆零基础入门教学",
+              "icon": "paint",
+              "resourceName": "男生化妆入门",
+              "resourceCategory": "beauty-fashion"
+            }
+          ],
+          "id": 37,
+          "children": []
+        },
+        {
+          "name": "玄学心理",
+          "slug": "Metaphysics-psychology",
+          "resources": [
+            {
+              "id": 398,
+              "title": "八字命理玄学教程",
+              "url": "https://pan.quark.cn/s/2f5b736c0685",
+              "description": "超全各类命理玄学占卜教程",
+              "icon": "bagua",
+              "resourceName": "八字命理玄学教程",
+              "resourceCategory": "Metaphysics-psychology"
+            },
+            {
+              "id": 399,
+              "title": "心理学课程",
+              "url": "https://pan.quark.cn/s/0eee46f041b8",
+              "description": "从心理学小白到催眠大师全程班",
+              "icon": "brain2",
+              "resourceName": "心理学课程",
+              "resourceCategory": "Metaphysics-psychology"
+            },
+            {
+              "id": 400,
+              "title": "大师算命教程",
+              "url": "https://pan.quark.cn/s/3948079f47b0",
+              "description": "跟着大师学八字算命",
+              "icon": "bagua",
+              "resourceName": "大师算命教程",
+              "resourceCategory": "Metaphysics-psychology"
+            },
+            {
+              "id": 401,
+              "title": "米卡·实占塔罗初阶课",
+              "url": "https://pan.quark.cn/s/f7f17b200269",
+              "description": "塔罗牌占卜入门课程",
+              "icon": "tarot",
+              "resourceName": "米卡·实占塔罗初阶课",
+              "resourceCategory": "Metaphysics-psychology"
+            },
+            {
+              "id": 402,
+              "title": "塔罗牌系统学习课",
+              "url": "https://pan.quark.cn/s/ffe46d650933",
+              "description": "从入门到精通塔罗牌学习",
+              "icon": "tarot",
+              "resourceName": "塔罗牌系统学习课",
+              "resourceCategory": "Metaphysics-psychology"
+            },
+            {
+              "id": 403,
+              "title": "易经完全通",
+              "url": "https://pan.quark.cn/s/9d659f5acfa9",
+              "description": "从易到难大师带你精通易经",
+              "icon": "taiji3",
+              "resourceName": "易经完全通",
+              "resourceCategory": "Metaphysics-psychology"
+            },
+            {
+              "id": 404,
+              "title": "零基础学习八字",
+              "url": "https://pan.quark.cn/s/dac596811538",
+              "description": "八字命理漫画版极简教学",
+              "icon": "bagua",
+              "resourceName": "零基础学习八字",
+              "resourceCategory": "Metaphysics-psychology"
+            },
+            {
+              "id": 405,
+              "title": "星座分析教学",
+              "url": "https://pan.quark.cn/s/939eceaf3761",
+              "description": "星座分析解读全程教学",
+              "icon": "libra",
+              "resourceName": "星座分析教学",
+              "resourceCategory": "Metaphysics-psychology"
+            }
+          ],
+          "id": 38,
+          "children": []
+        }
+      ],
+      "id": 32,
+      "resources": []
+    },
+    {
+      "name": "电子书籍",
+      "slug": "e-books",
+      "children": [
+        {
+          "name": "商科社科",
+          "slug": "business-and-social-sciences",
+          "resources": [
+            {
+              "id": 406,
+              "title": "34行业电子书大全",
+              "url": "https://pan.quark.cn/s/dbaafb4be328",
+              "description": "34种行业分类电子书大全",
+              "icon": "book3",
+              "resourceName": "34行业电子书大全",
+              "resourceCategory": "business-and-social-sciences"
+            },
+            {
+              "id": 407,
+              "title": "300本商业经典书籍",
+              "url": "https://pan.quark.cn/s/ae89092542a3",
+              "description": "300本商业经典书籍",
+              "icon": "book3",
+              "resourceName": "300本商业经典书籍",
+              "resourceCategory": "business-and-social-sciences"
+            },
+            {
+              "id": 408,
+              "title": "IGCSE经济学教材",
+              "url": "https://pan.quark.cn/s/33f458a9187a",
+              "description": "剑桥IGCSE商学+经济学原版",
+              "icon": "book3",
+              "resourceName": "IGCSE经济学教材",
+              "resourceCategory": "business-and-social-sciences"
+            },
+            {
+              "id": 409,
+              "title": "经济学书籍合集",
+              "url": "https://pan.quark.cn/s/e59d5de2b9c6",
+              "description": "经济学书籍合集",
+              "icon": "book3",
+              "resourceName": "经济学书籍合集",
+              "resourceCategory": "business-and-social-sciences"
+            },
+            {
+              "id": 410,
+              "title": "历年巴菲特股东大会",
+              "url": "https://pan.quark.cn/s/e3bb05ee82a3",
+              "description": "历年巴菲特股东大会+股东信",
+              "icon": "book3",
+              "resourceName": "历年巴菲特股东大会",
+              "resourceCategory": "business-and-social-sciences"
+            },
+            {
+              "id": 411,
+              "title": "曾仕强最全合集 ",
+              "url": "https://pan.quark.cn/s/3e825095679d",
+              "description": "《曾仕强》系列最全合集",
+              "icon": "book3",
+              "resourceName": "曾仕强最全合集 ",
+              "resourceCategory": "business-and-social-sciences"
+            },
+            {
+              "id": 412,
+              "title": "易中天全套资料",
+              "url": "https://pan.quark.cn/s/b7a227b3184d",
+              "description": "易中天书籍作品大全",
+              "icon": "book3",
+              "resourceName": "易中天全套资料",
+              "resourceCategory": "business-and-social-sciences"
+            }
+          ],
+          "id": 40,
+          "children": []
+        },
+        {
+          "name": "文学经典",
+          "slug": "literary-classics",
+          "resources": [
+            {
+              "id": 413,
+              "title": "3800+本英语原版书",
+              "url": "https://pan.quark.cn/s/ca59b941d62b",
+              "description": "3800+本英语原版书合集",
+              "icon": "literature",
+              "resourceName": "3800+本英语原版书",
+              "resourceCategory": "literary-classics"
+            },
+            {
+              "id": 414,
+              "title": "725本世界名著",
+              "url": "https://pan.quark.cn/s/e2102031a9de",
+              "description": "725本世界名著(英汉双语)",
+              "icon": "literature",
+              "resourceName": "725本世界名著",
+              "resourceCategory": "literary-classics"
+            },
+            {
+              "id": 415,
+              "title": "20世纪英语文学巅峰集",
+              "url": "https://pan.quark.cn/s/343486a57e99",
+              "description": "20世纪英语文学巅峰之作27册",
+              "icon": "literature",
+              "resourceName": "20世纪英语文学巅峰集",
+              "resourceCategory": "literary-classics"
+            },
+            {
+              "id": 416,
+              "title": "英文原著小说大合集",
+              "url": "https://pan.quark.cn/s/a6034e8b941a",
+              "description": "英文原著小说大合集1600本",
+              "icon": "literature",
+              "resourceName": "英文原著小说大合集",
+              "resourceCategory": "literary-classics"
+            },
+            {
+              "id": 417,
+              "title": "书虫牛津英汉双语合集",
+              "url": "https://pan.quark.cn/s/6f1e04b83ad6",
+              "description": "《书虫牛津英汉双语读物》全套",
+              "icon": "literature",
+              "resourceName": "书虫牛津英汉双语合集",
+              "resourceCategory": "literary-classics"
+            },
+            {
+              "id": 418,
+              "title": "豆瓣读书高分作品集",
+              "url": "https://pan.quark.cn/s/e8a946904dff",
+              "description": "16-24年豆瓣读书高分作品大全",
+              "icon": "literature",
+              "resourceName": "豆瓣读书高分作品集",
+              "resourceCategory": "literary-classics"
+            },
+            {
+              "id": 419,
+              "title": "亚马逊原版电子书集",
+              "url": "https://pan.quark.cn/s/962faf508549",
+              "description": "亚马逊原版电子书合集60G",
+              "icon": "literature",
+              "resourceName": "亚马逊原版电子书集",
+              "resourceCategory": "literary-classics"
+            },
+            {
+              "id": 420,
+              "title": "人民日报推荐读物大全",
+              "url": "https://pan.quark.cn/s/b44860a3e244",
+              "description": "人民日报整理经典书目149本",
+              "icon": "literature",
+              "resourceName": "人民日报推荐读物大全",
+              "resourceCategory": "literary-classics"
+            },
+            {
+              "id": 421,
+              "title": "学而思儿童经典大全",
+              "url": "https://pan.quark.cn/s/fc43346eec3e",
+              "description": "学而思精读儿童世界名著合集",
+              "icon": "literature",
+              "resourceName": "学而思儿童经典大全",
+              "resourceCategory": "literary-classics"
+            }
+          ],
+          "id": 41,
+          "children": []
+        },
+        {
+          "name": "科学技术",
+          "slug": "scientific-technology",
+          "resources": [
+            {
+              "id": 422,
+              "title": "500本心理学著作",
+              "url": "https://pan.quark.cn/s/ce59b4a67d4b",
+              "description": "500本心理学方面书籍合集",
+              "icon": "geography",
+              "resourceName": "500本心理学著作",
+              "resourceCategory": "scientific-technology"
+            },
+            {
+              "id": 423,
+              "title": "GeekTime出品合集",
+              "url": "https://pan.quark.cn/s/5ec5d92bfea8",
+              "description": "GeekTime出品合集",
+              "icon": "geography",
+              "resourceName": "GeekTime出品合集",
+              "resourceCategory": "scientific-technology"
+            },
+            {
+              "id": 424,
+              "title": "黑客技术学习书籍大合集",
+              "url": "https://pan.quark.cn/s/54d4e038bb22",
+              "description": "黑客技术学习书籍大合集",
+              "icon": "geography",
+              "resourceName": "黑客技术学习书籍大合集",
+              "resourceCategory": "scientific-technology"
+            },
+            {
+              "id": 425,
+              "title": "编程类电子书英文原版",
+              "url": "https://pan.quark.cn/s/4f2db170f221",
+              "description": "编程类电子书英文原版",
+              "icon": "geography",
+              "resourceName": "编程类电子书英文原版",
+              "resourceCategory": "scientific-technology"
+            },
+            {
+              "id": 426,
+              "title": "Paul Graham作品集",
+              "url": "https://pan.quark.cn/s/286f6567b412",
+              "description": "硅谷技术大佬作品合集",
+              "icon": "geography",
+              "resourceName": "Paul Graham作品集",
+              "resourceCategory": "scientific-technology"
+            },
+            {
+              "id": 427,
+              "title": "不列颠图解科学丛书",
+              "url": "https://pan.quark.cn/s/3988da56d8bc",
+              "description": "不列颠图解科学丛书",
+              "icon": "geography",
+              "resourceName": "不列颠图解科学丛书",
+              "resourceCategory": "scientific-technology"
+            },
+            {
+              "id": 428,
+              "title": "美国国家地理百年书本集",
+              "url": "https://pan.quark.cn/s/c8edb349045c",
+              "description": "美国国家地理1888~2024合集",
+              "icon": "geography",
+              "resourceName": "美国国家地理百年书本集",
+              "resourceCategory": "scientific-technology"
+            },
+            {
+              "id": 429,
+              "title": "儿童睡前科普故事合集",
+              "url": "https://pan.quark.cn/s/0fd13d172f54",
+              "description": "儿童睡前科普故事有声书",
+              "icon": "geography",
+              "resourceName": "儿童睡前科普故事合集",
+              "resourceCategory": "scientific-technology"
+            },
+            {
+              "id": 430,
+              "title": "《史前巨兽大揭秘》",
+              "url": "https://pan.quark.cn/s/d8ea63e9e667",
+              "description": "儿童古生物知识科普有声书",
+              "icon": "geography",
+              "resourceName": "《史前巨兽大揭秘》",
+              "resourceCategory": "scientific-technology"
+            }
+          ],
+          "id": 42,
+          "children": []
+        },
+        {
+          "name": "小说传记",
+          "slug": "novels-biographies",
+          "resources": [
+            {
+              "id": 431,
+              "title": "100本恐怖惊悚书",
+              "url": "https://pan.quark.cn/s/1a3d7e459a62",
+              "description": "100本恐怖惊悚书集",
+              "icon": "readbook",
+              "resourceName": "100本恐怖惊悚书",
+              "resourceCategory": "novels-biographies"
+            },
+            {
+              "id": 432,
+              "title": "1000本人物传记",
+              "url": "https://pan.quark.cn/s/8aaef0110a85",
+              "description": "1000本人物传记合集",
+              "icon": "readbook",
+              "resourceName": "1000本人物传记",
+              "resourceCategory": "novels-biographies"
+            },
+            {
+              "id": 433,
+              "title": "推理悬疑书单大合集",
+              "url": "https://pan.quark.cn/s/6be5037139a5",
+              "description": "推理悬疑书单大合集",
+              "icon": "readbook",
+              "resourceName": "推理悬疑书单大合集",
+              "resourceCategory": "novels-biographies"
+            },
+            {
+              "id": 434,
+              "title": "沙丘序曲三部曲",
+              "url": "https://pan.quark.cn/s/93edf8fb68cc",
+              "description": "沙丘序曲三部曲套装全3册",
+              "icon": "readbook",
+              "resourceName": "沙丘序曲三部曲",
+              "resourceCategory": "novels-biographies"
+            }
+          ],
+          "id": 43,
+          "children": []
+        },
+        {
+          "name": "国学古籍",
+          "slug": "ancient-chinese-classics",
+          "resources": [
+            {
+              "id": 435,
+              "title": "全国各地地方志县志",
+              "url": "https://pan.quark.cn/s/6501db402059",
+              "description": "4000+本全国各地地方志县志",
+              "icon": "script",
+              "resourceName": "全国各地地方志县志",
+              "resourceCategory": "ancient-chinese-classics"
+            },
+            {
+              "id": 436,
+              "title": "日本掠夺自中国的古籍",
+              "url": "https://pan.quark.cn/s/274780d3e402",
+              "description": "流失日本的中国古籍高清扫描本",
+              "icon": "script",
+              "resourceName": "日本掠夺自中国的古籍",
+              "resourceCategory": "ancient-chinese-classics"
+            },
+            {
+              "id": 437,
+              "title": "道家资料合集",
+              "url": "https://pan.quark.cn/s/a2474c9fefbd",
+              "description": "522本超稀有珍藏道家资料合集",
+              "icon": "script",
+              "resourceName": "道家资料合集",
+              "resourceCategory": "ancient-chinese-classics"
+            },
+            {
+              "id": 438,
+              "title": "道家古籍70本",
+              "url": "https://pan.quark.cn/s/5476b5e94e2f",
+              "description": "道家古籍70本合集",
+              "icon": "script",
+              "resourceName": "道家古籍70本",
+              "resourceCategory": "ancient-chinese-classics"
+            },
+            {
+              "id": 439,
+              "title": "绝版玄学古籍",
+              "url": "https://pan.quark.cn/s/bd003b1b512d",
+              "description": "风水/易经/祝由/医术绝版古籍",
+              "icon": "script",
+              "resourceName": "绝版玄学古籍",
+              "resourceCategory": "ancient-chinese-classics"
+            },
+            {
+              "id": 440,
+              "title": "上千本医学类书籍",
+              "url": "https://pan.quark.cn/s/535eb4196653",
+              "description": "48G上千本医学类书籍大合集",
+              "icon": "script",
+              "resourceName": "上千本医学类书籍",
+              "resourceCategory": "ancient-chinese-classics"
+            },
+            {
+              "id": 441,
+              "title": "永乐大典台北藏本",
+              "url": "https://pan.quark.cn/s/44bfe6b40439",
+              "description": "永乐大典台北藏本",
+              "icon": "script",
+              "resourceName": "永乐大典台北藏本",
+              "resourceCategory": "ancient-chinese-classics"
+            },
+            {
+              "id": 442,
+              "title": "中华健身养生合集",
+              "url": "https://pan.quark.cn/s/6eb1fcc11d26",
+              "description": "中华健身养生合集",
+              "icon": "script",
+              "resourceName": "中华健身养生合集",
+              "resourceCategory": "ancient-chinese-classics"
+            },
+            {
+              "id": 443,
+              "title": "紫微斗数合集",
+              "url": "https://pan.quark.cn/s/97c4d1ba3d9c",
+              "description": "紫微斗数各版本全书合集",
+              "icon": "script",
+              "resourceName": "紫微斗数合集",
+              "resourceCategory": "ancient-chinese-classics"
+            },
+            {
+              "id": 444,
+              "title": "《金瓶梅》各版本大合集",
+              "url": "https://pan.quark.cn/s/5e89bfc30b1e",
+              "description": "《金瓶梅》各版本大合集",
+              "icon": "script",
+              "resourceName": "《金瓶梅》各版本大合集",
+              "resourceCategory": "ancient-chinese-classics"
+            },
+            {
+              "id": 445,
+              "title": "《清朝条约全集》",
+              "url": "https://pan.quark.cn/s/5add38fde3b8",
+              "description": "《清朝条约全集》",
+              "icon": "script",
+              "resourceName": "《清朝条约全集》",
+              "resourceCategory": "ancient-chinese-classics"
+            },
+            {
+              "id": 446,
+              "title": "《圆明园四十景图咏》",
+              "url": "https://pan.quark.cn/s/ee08da4dd371",
+              "description": "原画超清24000像素分帧图片",
+              "icon": "script",
+              "resourceName": "《圆明园四十景图咏》",
+              "resourceCategory": "ancient-chinese-classics"
+            },
+            {
+              "id": 447,
+              "title": "图解经典系列合集",
+              "url": "https://pan.quark.cn/s/2d39ef4ae90e",
+              "description": "图解老庄/易经/术数/奇门遁甲",
+              "icon": "script",
+              "resourceName": "图解经典系列合集",
+              "resourceCategory": "ancient-chinese-classics"
+            },
+            {
+              "id": 448,
+              "title": "古代国画名画合集",
+              "url": "https://pan.quark.cn/s/be690e16678b",
+              "description": "古代国画名画高清图合集",
+              "icon": "script",
+              "resourceName": "古代国画名画合集",
+              "resourceCategory": "ancient-chinese-classics"
+            },
+            {
+              "id": 449,
+              "title": "各类中国古籍大全",
+              "url": "https://pan.quark.cn/s/54dc61e7341d",
+              "description": "山海经/武术/医书/永乐大典等",
+              "icon": "script",
+              "resourceName": "各类中国古籍大全",
+              "resourceCategory": "ancient-chinese-classics"
+            }
+          ],
+          "id": 44,
+          "children": []
+        },
+        {
+          "name": "闲书杂项",
+          "slug": "miscellaneous-books",
+          "resources": [
+            {
+              "id": 450,
+              "title": "中国各省民间故事收集大全",
+              "url": "https://pan.quark.cn/s/8d5e143432c1",
+              "description": "中国各省民间故事收集大全",
+              "icon": "bookshelf3",
+              "resourceName": "中国各省民间故事收集大全",
+              "resourceCategory": "miscellaneous-books"
+            },
+            {
+              "id": 451,
+              "title": "历朝历代野史秘史合集",
+              "url": "https://pan.quark.cn/s/338f03367e30",
+              "description": "历朝历代野史秘史合集",
+              "icon": "bookshelf3",
+              "resourceName": "历朝历代野史秘史合集",
+              "resourceCategory": "miscellaneous-books"
+            },
+            {
+              "id": 452,
+              "title": "黑神话悟空影神图原画",
+              "url": "https://pan.quark.cn/s/99053421eec6",
+              "description": "黑神话悟空影神图角色图鉴原画",
+              "icon": "bookshelf3",
+              "resourceName": "黑神话悟空影神图原画",
+              "resourceCategory": "miscellaneous-books"
+            },
+            {
+              "id": 453,
+              "title": "国内旅游攻略大全",
+              "url": "https://pan.quark.cn/s/915dc27a2310",
+              "description": "国内旅游攻略大全",
+              "icon": "bookshelf3",
+              "resourceName": "国内旅游攻略大全",
+              "resourceCategory": "miscellaneous-books"
+            },
+            {
+              "id": 454,
+              "title": "全国研学手册",
+              "url": "https://pan.quark.cn/s/4251c3896e7f",
+              "description": "全国研学手册高清PDF合集",
+              "icon": "bookshelf3",
+              "resourceName": "全国研学手册",
+              "resourceCategory": "miscellaneous-books"
+            },
+            {
+              "id": 455,
+              "title": "自驾进藏全线路高清图",
+              "url": "https://pan.quark.cn/s/6c4f72c33336",
+              "description": "自驾进藏全线路高清图",
+              "icon": "bookshelf3",
+              "resourceName": "自驾进藏全线路高清图",
+              "resourceCategory": "miscellaneous-books"
+            },
+            {
+              "id": 456,
+              "title": "超中国高清3D地图",
+              "url": "https://pan.quark.cn/s/5ced4f590376",
+              "description": "超中国高清3D地图",
+              "icon": "bookshelf3",
+              "resourceName": "超中国高清3D地图",
+              "resourceCategory": "miscellaneous-books"
+            },
+            {
+              "id": 457,
+              "title": "蔡澜作品合集",
+              "url": "https://pan.quark.cn/s/7d3808a53d1a",
+              "description": "蔡澜作品合集",
+              "icon": "bookshelf3",
+              "resourceName": "蔡澜作品合集",
+              "resourceCategory": "miscellaneous-books"
+            },
+            {
+              "id": 458,
+              "title": "李笑来作品集",
+              "url": "https://pan.quark.cn/s/e082d4f441ed",
+              "description": "李笑来个人作品集",
+              "icon": "bookshelf3",
+              "resourceName": "李笑来作品集",
+              "resourceCategory": "miscellaneous-books"
+            },
+            {
+              "id": 459,
+              "title": "乐高搭建图纸",
+              "url": "https://pan.quark.cn/s/8c4b3ee3c581",
+              "description": "乐高搭建图纸",
+              "icon": "bookshelf3",
+              "resourceName": "乐高搭建图纸",
+              "resourceCategory": "miscellaneous-books"
+            },
+            {
+              "id": 460,
+              "title": "线描花鸟工笔底稿",
+              "url": "https://pan.quark.cn/s/853ce990cb56",
+              "description": "线描花鸟工笔底稿",
+              "icon": "bookshelf3",
+              "resourceName": "线描花鸟工笔底稿",
+              "resourceCategory": "miscellaneous-books"
+            },
+            {
+              "id": 461,
+              "title": "航空母舰设计图纸",
+              "url": "https://pan.quark.cn/s/6b19248ca76f",
+              "description": "航空母舰设计图纸",
+              "icon": "bookshelf3",
+              "resourceName": "航空母舰设计图纸",
+              "resourceCategory": "miscellaneous-books"
+            },
+            {
+              "id": 462,
+              "title": "美国F15轰炸机和导弹图纸",
+              "url": "https://pan.quark.cn/s/302a4ceba9a4",
+              "description": "美国F15轰炸机和导弹图纸",
+              "icon": "bookshelf3",
+              "resourceName": "美国F15轰炸机和导弹图纸",
+              "resourceCategory": "miscellaneous-books"
+            }
+          ],
+          "id": 45,
+          "children": []
+        }
+      ],
+      "id": 39,
+      "resources": []
+    },
+    {
+      "name": "影音娱乐",
+      "slug": "media",
+      "children": [
+        {
+          "name": "经典影视",
+          "slug": "classic-movies",
+          "resources": [
+            {
+              "id": 463,
+              "title": "25部数学纪录片合集",
+              "url": "https://pan.quark.cn/s/75bb9ba0b94c",
+              "description": "25部数学纪录片合集",
+              "icon": "movie2",
+              "resourceName": "25部数学纪录片合集",
+              "resourceCategory": "classic-movies"
+            },
+            {
+              "id": 464,
+              "title": "BBC纪录片专题",
+              "url": "https://pan.quark.cn/s/c3aa3580989f",
+              "description": "BBC纪录片专题",
+              "icon": "movie2",
+              "resourceName": "BBC纪录片专题",
+              "resourceCategory": "classic-movies"
+            },
+            {
+              "id": 465,
+              "title": "中国通史100集全",
+              "url": "https://pan.quark.cn/s/a4c342cbdf32",
+              "description": "中国通史100集全",
+              "icon": "movie2",
+              "resourceName": "中国通史100集全",
+              "resourceCategory": "classic-movies"
+            },
+            {
+              "id": 466,
+              "title": "世界杯1930年至2022年",
+              "url": "https://pan.quark.cn/s/85aafe0bb404",
+              "description": "世界杯1930年至2022年合集",
+              "icon": "movie2",
+              "resourceName": "世界杯1930年至2022年",
+              "resourceCategory": "classic-movies"
+            },
+            {
+              "id": 467,
+              "title": "百家讲坛（按人分类）",
+              "url": "https://pan.quark.cn/s/fc8fb8e15dae",
+              "description": "百家讲坛合集（按人分类）",
+              "icon": "movie2",
+              "resourceName": "百家讲坛（按人分类）",
+              "resourceCategory": "classic-movies"
+            },
+            {
+              "id": 468,
+              "title": "百家讲坛 (2001~2024) ",
+              "url": "https://pan.quark.cn/s/b3f7cc4fd4ba",
+              "description": "百家讲坛 (2001~2024) ",
+              "icon": "movie2",
+              "resourceName": "百家讲坛 (2001~2024) ",
+              "resourceCategory": "classic-movies"
+            },
+            {
+              "id": 469,
+              "title": "各大制片厂老电影修复",
+              "url": "https://pan.quark.cn/s/bf3e614b19b4",
+              "description": "各大制片厂老电影修复合集",
+              "icon": "movie2",
+              "resourceName": "各大制片厂老电影修复",
+              "resourceCategory": "classic-movies"
+            },
+            {
+              "id": 470,
+              "title": "1920-1990老电影合集",
+              "url": "https://pan.quark.cn/s/16e3c3708c76",
+              "description": "1920-1990老电影合集",
+              "icon": "movie2",
+              "resourceName": "1920-1990老电影合集",
+              "resourceCategory": "classic-movies"
+            },
+            {
+              "id": 471,
+              "title": "2025各省春晚合集",
+              "url": "https://pan.quark.cn/s/f3474e4be5e5",
+              "description": "2025各省春晚合集",
+              "icon": "movie2",
+              "resourceName": "2025各省春晚合集",
+              "resourceCategory": "classic-movies"
+            },
+            {
+              "id": 472,
+              "title": "春节必看经典小品合集",
+              "url": "https://pan.quark.cn/s/b4e1c61f4798",
+              "description": "春节必看经典小品合集",
+              "icon": "movie2",
+              "resourceName": "春节必看经典小品合集",
+              "resourceCategory": "classic-movies"
+            },
+            {
+              "id": 473,
+              "title": "猫和老鼠电影合集",
+              "url": "https://pan.quark.cn/s/aa5b94e0797d",
+              "description": "猫和老鼠电影合集",
+              "icon": "movie2",
+              "resourceName": "猫和老鼠电影合集",
+              "resourceCategory": "classic-movies"
+            },
+            {
+              "id": 474,
+              "title": "人人影视电影合集",
+              "url": "https://pan.quark.cn/s/0bb8cea1e2ce",
+              "description": "人人影视电影合集",
+              "icon": "movie2",
+              "resourceName": "人人影视电影合集",
+              "resourceCategory": "classic-movies"
+            },
+            {
+              "id": 475,
+              "title": "经典影星电影合集",
+              "url": "https://pan.quark.cn/s/281c9dfcb9a1",
+              "description": "经典影星电影合集",
+              "icon": "movie2",
+              "resourceName": "经典影星电影合集",
+              "resourceCategory": "classic-movies"
+            },
+            {
+              "id": 476,
+              "title": "周星驰电影合集",
+              "url": "https://pan.quark.cn/s/2f1dd1b6fdad",
+              "description": "周星驰电影合集",
+              "icon": "movie2",
+              "resourceName": "周星驰电影合集",
+              "resourceCategory": "classic-movies"
+            },
+            {
+              "id": 477,
+              "title": "成龙电影合集",
+              "url": "https://pan.quark.cn/s/c40d1d787766",
+              "description": "成龙电影合集",
+              "icon": "movie2",
+              "resourceName": "成龙电影合集",
+              "resourceCategory": "classic-movies"
+            },
+            {
+              "id": 478,
+              "title": "老友记1-10季+重聚特辑",
+              "url": "https://pan.quark.cn/s/69ac4129f737",
+              "description": "老友记1-10季+重聚特辑",
+              "icon": "movie2",
+              "resourceName": "老友记1-10季+重聚特辑",
+              "resourceCategory": "classic-movies"
+            },
+            {
+              "id": 479,
+              "title": "迪士尼系列动画139部",
+              "url": "https://pan.quark.cn/s/3295f387e232",
+              "description": "迪士尼系列动画139部蓝光珍藏",
+              "icon": "movie2",
+              "resourceName": "迪士尼系列动画139部",
+              "resourceCategory": "classic-movies"
+            },
+            {
+              "id": 480,
+              "title": "宫崎骏作品合集",
+              "url": "https://pan.quark.cn/s/313d8e390703",
+              "description": "宫崎骏作品合集",
+              "icon": "movie2",
+              "resourceName": "宫崎骏作品合集",
+              "resourceCategory": "classic-movies"
+            },
+            {
+              "id": 481,
+              "title": "俄剧百部",
+              "url": "https://pan.quark.cn/s/b655758866fd",
+              "description": "俄罗斯电视剧百部合集",
+              "icon": "movie2",
+              "resourceName": "俄剧百部",
+              "resourceCategory": "classic-movies"
+            },
+            {
+              "id": 482,
+              "title": "东京爱情故事",
+              "url": "https://pan.quark.cn/s/79a3aaa84cd2",
+              "description": "东京爱情故事",
+              "icon": "movie2",
+              "resourceName": "东京爱情故事",
+              "resourceCategory": "classic-movies"
+            },
+            {
+              "id": 483,
+              "title": "TGC东京时装秀合集",
+              "url": "https://pan.quark.cn/s/5aefe0a976a1",
+              "description": "TGC东京时装秀合集",
+              "icon": "movie2",
+              "resourceName": "TGC东京时装秀合集",
+              "resourceCategory": "classic-movies"
+            }
+          ],
+          "id": 47,
+          "children": []
+        },
+        {
+          "name": "经典动漫",
+          "slug": "classic-anime",
+          "resources": [
+            {
+              "id": 484,
+              "title": "奥特曼动画合集",
+              "url": "https://pan.quark.cn/s/861338df68f3",
+              "description": "奥特曼动画13部合集",
+              "icon": "batman",
+              "resourceName": "奥特曼动画合集",
+              "resourceCategory": "classic-anime"
+            },
+            {
+              "id": 485,
+              "title": "七龙珠作品合集",
+              "url": "https://pan.quark.cn/s/6e066b35aca2",
+              "description": "七龙珠1-6季+22部剧场版+漫画",
+              "icon": "batman",
+              "resourceName": "七龙珠作品合集",
+              "resourceCategory": "classic-anime"
+            },
+            {
+              "id": 486,
+              "title": "机动战士高达全系列",
+              "url": "https://pan.quark.cn/s/b19e8d4168eb",
+              "description": "剧场版+OVA+TV版全系列收藏",
+              "icon": "batman",
+              "resourceName": "机动战士高达全系列",
+              "resourceCategory": "classic-anime"
+            },
+            {
+              "id": 487,
+              "title": "幽游白书完全版",
+              "url": "https://pan.quark.cn/s/428481234cc4",
+              "description": "幽游白书完全版1-15合辑",
+              "icon": "batman",
+              "resourceName": "幽游白书完全版",
+              "resourceCategory": "classic-anime"
+            },
+            {
+              "id": 488,
+              "title": "JOJO的奇妙冒险",
+              "url": "https://pan.quark.cn/s/922bdf63b9c2",
+              "description": "JOJO的奇妙冒险S1-S6全系列",
+              "icon": "batman",
+              "resourceName": "JOJO的奇妙冒险",
+              "resourceCategory": "classic-anime"
+            },
+            {
+              "id": 489,
+              "title": "圣斗士大合集",
+              "url": "https://pan.quark.cn/s/b86538074756",
+              "description": "圣斗士星矢全系列合集",
+              "icon": "batman",
+              "resourceName": "圣斗士大合集",
+              "resourceCategory": "classic-anime"
+            },
+            {
+              "id": 490,
+              "title": "新海诚作品集",
+              "url": "https://pan.quark.cn/s/07a0a507862b",
+              "description": "新海诚动画电影作品集",
+              "icon": "batman",
+              "resourceName": "新海诚作品集",
+              "resourceCategory": "classic-anime"
+            },
+            {
+              "id": 491,
+              "title": "今敏导演动画电影",
+              "url": "https://pan.quark.cn/s/0dd87c59bca8",
+              "description": "今敏导演的动画电影作品集",
+              "icon": "batman",
+              "resourceName": "今敏导演动画电影",
+              "resourceCategory": "classic-anime"
+            },
+            {
+              "id": 492,
+              "title": "漫威漫画最全合集",
+              "url": "https://pan.quark.cn/s/f521d0c86d58",
+              "description": "漫威漫画全网最全合集PDF",
+              "icon": "batman",
+              "resourceName": "漫威漫画最全合集",
+              "resourceCategory": "classic-anime"
+            },
+            {
+              "id": 493,
+              "title": "丁丁历险记合集",
+              "url": "https://pan.quark.cn/s/905bab500e03",
+              "description": "丁丁历险记合集",
+              "icon": "batman",
+              "resourceName": "丁丁历险记合集",
+              "resourceCategory": "classic-anime"
+            },
+            {
+              "id": 494,
+              "title": "天才小钓手",
+              "url": "https://pan.quark.cn/s/be300ad0cc36",
+              "description": "天才小钓手全系列漫画",
+              "icon": "batman",
+              "resourceName": "天才小钓手",
+              "resourceCategory": "classic-anime"
+            },
+            {
+              "id": 495,
+              "title": "黄玉郎全集",
+              "url": "https://pan.quark.cn/s/16584f5c6a2e",
+              "description": "黄玉郎港漫作品全集",
+              "icon": "batman",
+              "resourceName": "黄玉郎全集",
+              "resourceCategory": "classic-anime"
+            },
+            {
+              "id": 496,
+              "title": "乌龙院大全集",
+              "url": "https://pan.quark.cn/s/bef2b952449f",
+              "description": "四格漫画/大长篇/前传系列",
+              "icon": "batman",
+              "resourceName": "乌龙院大全集",
+              "resourceCategory": "classic-anime"
+            }
+          ],
+          "id": 48,
+          "children": []
+        },
+        {
+          "name": "经典音乐",
+          "slug": "classic-music",
+          "resources": [
+            {
+              "id": 497,
+              "title": "60-90年代经典老歌",
+              "url": "https://pan.quark.cn/s/b39d12c5df8f",
+              "description": "60-90年代经典老歌1100首",
+              "icon": "headphone",
+              "resourceName": "60-90年代经典老歌",
+              "resourceCategory": "classic-music"
+            },
+            {
+              "id": 498,
+              "title": "Beyond全专辑合集",
+              "url": "https://pan.quark.cn/s/703283d94d4a",
+              "description": "Beyond乐队全专辑合集",
+              "icon": "headphone",
+              "resourceName": "Beyond全专辑合集",
+              "resourceCategory": "classic-music"
+            },
+            {
+              "id": 499,
+              "title": "超全中国戏曲合集",
+              "url": "https://pan.quark.cn/s/760ba5eac4d0",
+              "description": "超全中国戏曲合集",
+              "icon": "headphone",
+              "resourceName": "超全中国戏曲合集",
+              "resourceCategory": "classic-music"
+            },
+            {
+              "id": 500,
+              "title": "陈奕迅音乐合集",
+              "url": "https://pan.quark.cn/s/c9eb45ef07b7",
+              "description": "陈奕迅音乐合集",
+              "icon": "headphone",
+              "resourceName": "陈奕迅音乐合集",
+              "resourceCategory": "classic-music"
+            },
+            {
+              "id": 501,
+              "title": "德云社相声2020-2024",
+              "url": "https://pan.quark.cn/s/dc44055e7f7b",
+              "description": "德云社相声2020-2024",
+              "icon": "headphone",
+              "resourceName": "德云社相声2020-2024",
+              "resourceCategory": "classic-music"
+            },
+            {
+              "id": 502,
+              "title": "惠威试音碟歌曲合集",
+              "url": "https://pan.quark.cn/s/a54a902fdd68",
+              "description": "惠威试音碟歌曲合集",
+              "icon": "headphone",
+              "resourceName": "惠威试音碟歌曲合集",
+              "resourceCategory": "classic-music"
+            },
+            {
+              "id": 503,
+              "title": "Taylor Swift霉霉专辑",
+              "url": "https://pan.quark.cn/s/7132714281d9",
+              "description": "Taylor Swift专辑合集",
+              "icon": "headphone",
+              "resourceName": "Taylor Swift霉霉专辑",
+              "resourceCategory": "classic-music"
+            },
+            {
+              "id": 504,
+              "title": "五月天乐队合集",
+              "url": "https://pan.quark.cn/s/a77a0184f1cf",
+              "description": "五月天乐队作品合集",
+              "icon": "headphone",
+              "resourceName": "五月天乐队合集",
+              "resourceCategory": "classic-music"
+            },
+            {
+              "id": 505,
+              "title": "歌星演唱会大合辑",
+              "url": "https://pan.quark.cn/s/cfa21850190a",
+              "description": "歌星演唱会大合辑",
+              "icon": "headphone",
+              "resourceName": "歌星演唱会大合辑",
+              "resourceCategory": "classic-music"
+            },
+            {
+              "id": 506,
+              "title": "周杰伦无损音乐集合",
+              "url": "https://pan.quark.cn/s/788449638ab1",
+              "description": "周杰伦无损音乐集合",
+              "icon": "headphone",
+              "resourceName": "周杰伦无损音乐集合",
+              "resourceCategory": "classic-music"
+            }
+          ],
+          "id": 49,
+          "children": []
+        }
+      ],
+      "id": 46,
+      "resources": []
+    }
+  ]
+}

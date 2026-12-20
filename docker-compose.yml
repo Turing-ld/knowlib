@@ -1,0 +1,12 @@
+services:
+  knowlib:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        NEXT_PUBLIC_GA_ID: ${NEXT_PUBLIC_GA_ID:-}
+    image: knowlib:latest
+    container_name: knowlib
+    ports:
+      - "${PORT:-3000}:3000"
+    restart: unless-stopped
