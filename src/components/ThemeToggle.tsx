@@ -1,16 +1,15 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { applyTheme, THEME_STORAGE_KEY, type Theme } from "./ThemeProvider";
+import { applyTheme, getSavedTheme, type Theme } from "./ThemeProvider";
 
 export default function ThemeToggle({ className = "" }: { className?: string }) {
   const [mounted, setMounted] = useState(false);
-  const [theme, setTheme] = useState<Theme>("light");
+  const [theme, setTheme] = useState<Theme>("dark");
 
   useEffect(() => {
     const timer = window.setTimeout(() => {
-      const saved = window.localStorage.getItem(THEME_STORAGE_KEY);
-      const initial: Theme = saved === "dark" || saved === "light" ? saved : "dark";
+      const initial: Theme = getSavedTheme() ?? "dark";
       setTheme(initial);
       applyTheme(initial);
       setMounted(true);

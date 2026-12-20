@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import HomeClient from "@/components/HomeClient";
 import rawData from "@/data/site-data.json";
 import type { CategoryNode, SiteData, SiteStats } from "@/types/resource";
@@ -21,5 +22,9 @@ export default function HomePage() {
   const data = rawData as SiteData;
   const stats = computeStats(data.tree);
 
-  return <HomeClient tree={data.tree} stats={stats} site={data.site} />;
+  return (
+    <Suspense fallback={null}>
+      <HomeClient tree={data.tree} stats={stats} site={data.site} />
+    </Suspense>
+  );
 }

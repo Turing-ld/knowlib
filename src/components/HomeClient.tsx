@@ -425,7 +425,7 @@ export default function HomeClient({
                         strokeLinecap="round"
                       />
                     </svg>
-                    {stats.resources} 个链接
+                    {`${stats.resources} 个链接`}
                   </span>
                   <span className="stat-pill">
                     <svg
@@ -445,7 +445,7 @@ export default function HomeClient({
                         strokeLinecap="round"
                       />
                     </svg>
-                    {stats.categories} 个分类
+                    {`${stats.categories} 个分类`}
                   </span>
                 </div>
               </div>

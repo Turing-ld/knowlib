@@ -31,8 +31,8 @@ export default function RootLayout({
   const gaId = process.env.NEXT_PUBLIC_GA_ID;
 
   return (
-    <html lang="zh-CN" suppressHydrationWarning>
-      <head>
+    <html lang="zh-CN" data-theme="dark" suppressHydrationWarning>
+      <body className={`${inter.className} antialiased`}>
         {gaId && (
           <>
             <Script
@@ -49,8 +49,6 @@ export default function RootLayout({
             </Script>
           </>
         )}
-      </head>
-      <body className={`${inter.className} antialiased`}>
         <ThemeProvider>{children}</ThemeProvider>
       </body>
     </html>

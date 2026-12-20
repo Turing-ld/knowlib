@@ -5,60 +5,7 @@
   --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
 }
 
-[data-theme="light"] {
-  --background: #f0f4fc;
-  --foreground: #0f172a;
-  --text-primary: #0f172a;
-  --text-secondary: #334155;
-  --text-muted: #64748b;
-  --text-faint: #94a3b8;
-  --surface: #ffffffd1;
-  --border: #0f172a14;
-  --card-bg: #ffffffeb;
-  --card-border: #0f172a14;
-  --card-shadow: 0 4px 24px #0f172a0f;
-  --card-hover-shadow: 0 8px 32px #6366f11f;
-  --glass-panel-bg: #ffffffbf;
-  --glass-panel-border: #0f172a14;
-  --input-bg: #fffffff2;
-  --input-border: #0f172a1f;
-  --input-color: #0f172a;
-  --placeholder: #94a3b8;
-  --nav-hover-bg: #6366f114;
-  --nav-hover-color: #4f46e5;
-  --nav-color: #64748b;
-  --aurora-opacity: 0.28;
-  --grid-line: #0f172a0d;
-  --favicon-inner: #f8fafc;
-  --overlay: #0f172a40;
-  --footer-border: #0f172a14;
-  --badge-bg: #0f172a0d;
-  --badge-color: #64748b;
-  --card-shine-color: #ffffffb3;
-  --logo-glow: #6366f159;
-  --secondary-btn-color: #475569;
-  --secondary-btn-hover-color: #4f46e5;
-  --secondary-btn-bg: #ffffffe6;
-  --secondary-btn-border: #0f172a1f;
-  --search-focus-glow: #6366f126;
-  --hero-subtitle: #ffffffe0;
-  --sidebar-label: #94a3b8;
-  --sidebar-child-border: #0f172a1a;
-  --table-head-bg: #0f172a08;
-  --table-divide: #0f172a0f;
-  --table-hover: #6366f10f;
-  --edit-bg: #6366f10f;
-  --link-accent: #4f46e5;
-  --toggle-bg: #ffffffe6;
-  --toggle-border: #0f172a1a;
-  --toggle-color: #64748b;
-  --toggle-hover-bg: #6366f114;
-  --toggle-hover-color: #4f46e5;
-  --shimmer-1: #0f172a;
-  --shimmer-2: #4f46e5;
-  --shimmer-3: #0891b2;
-}
-
+:root,
 [data-theme="dark"] {
   --background: #06060f;
   --foreground: #e2e8f0;
@@ -111,6 +58,60 @@
   --shimmer-1: #fff;
   --shimmer-2: #c7d2fe;
   --shimmer-3: #67e8f9;
+}
+
+[data-theme="light"] {
+  --background: #f0f4fc;
+  --foreground: #0f172a;
+  --text-primary: #0f172a;
+  --text-secondary: #334155;
+  --text-muted: #64748b;
+  --text-faint: #94a3b8;
+  --surface: #ffffffd1;
+  --border: #0f172a14;
+  --card-bg: #ffffffeb;
+  --card-border: #0f172a14;
+  --card-shadow: 0 4px 24px #0f172a0f;
+  --card-hover-shadow: 0 8px 32px #6366f11f;
+  --glass-panel-bg: #ffffffbf;
+  --glass-panel-border: #0f172a14;
+  --input-bg: #fffffff2;
+  --input-border: #0f172a1f;
+  --input-color: #0f172a;
+  --placeholder: #94a3b8;
+  --nav-hover-bg: #6366f114;
+  --nav-hover-color: #4f46e5;
+  --nav-color: #64748b;
+  --aurora-opacity: 0.28;
+  --grid-line: #0f172a0d;
+  --favicon-inner: #f8fafc;
+  --overlay: #0f172a40;
+  --footer-border: #0f172a14;
+  --badge-bg: #0f172a0d;
+  --badge-color: #64748b;
+  --card-shine-color: #ffffffb3;
+  --logo-glow: #6366f159;
+  --secondary-btn-color: #475569;
+  --secondary-btn-hover-color: #4f46e5;
+  --secondary-btn-bg: #ffffffe6;
+  --secondary-btn-border: #0f172a1f;
+  --search-focus-glow: #6366f126;
+  --hero-subtitle: #ffffffe0;
+  --sidebar-label: #94a3b8;
+  --sidebar-child-border: #0f172a1a;
+  --table-head-bg: #0f172a08;
+  --table-divide: #0f172a0f;
+  --table-hover: #6366f10f;
+  --edit-bg: #6366f10f;
+  --link-accent: #4f46e5;
+  --toggle-bg: #ffffffe6;
+  --toggle-border: #0f172a1a;
+  --toggle-color: #64748b;
+  --toggle-hover-bg: #6366f114;
+  --toggle-hover-color: #4f46e5;
+  --shimmer-1: #0f172a;
+  --shimmer-2: #4f46e5;
+  --shimmer-3: #0891b2;
 }
 
 body {
